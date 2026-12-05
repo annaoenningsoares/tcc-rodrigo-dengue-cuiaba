@@ -1,0 +1,421 @@
+h,ano,modelo,semente,grupo,imp
+1,2017,V1 + crescimento,42,Casos recentes,122.83715
+1,2017,V1 + crescimento,42,Sazonalidade,6.11037
+1,2017,V1 + crescimento,42,Crescimento,10.45022
+1,2017,V1 + crescimento,43,Casos recentes,121.39114
+1,2017,V1 + crescimento,43,Sazonalidade,6.30128
+1,2017,V1 + crescimento,43,Crescimento,9.66929
+1,2017,V1 + crescimento,44,Casos recentes,114.19562
+1,2017,V1 + crescimento,44,Sazonalidade,6.42347
+1,2017,V1 + crescimento,44,Crescimento,12.47527
+1,2017,V1 + crescimento,45,Casos recentes,108.95612
+1,2017,V1 + crescimento,45,Sazonalidade,5.21875
+1,2017,V1 + crescimento,45,Crescimento,12.48079
+1,2017,V1 + crescimento,46,Casos recentes,117.66994
+1,2017,V1 + crescimento,46,Sazonalidade,5.61635
+1,2017,V1 + crescimento,46,Crescimento,9.97764
+1,2017,V1 + cresc. + aceleração,42,Casos recentes,112.97192
+1,2017,V1 + cresc. + aceleração,42,Sazonalidade,2.57886
+1,2017,V1 + cresc. + aceleração,42,Crescimento,7.55462
+1,2017,V1 + cresc. + aceleração,43,Casos recentes,114.95874
+1,2017,V1 + cresc. + aceleração,43,Sazonalidade,3.92105
+1,2017,V1 + cresc. + aceleração,43,Crescimento,6.84751
+1,2017,V1 + cresc. + aceleração,44,Casos recentes,120.35901
+1,2017,V1 + cresc. + aceleração,44,Sazonalidade,3.82966
+1,2017,V1 + cresc. + aceleração,44,Crescimento,6.81875
+1,2017,V1 + cresc. + aceleração,45,Casos recentes,117.43868
+1,2017,V1 + cresc. + aceleração,45,Sazonalidade,3.52782
+1,2017,V1 + cresc. + aceleração,45,Crescimento,8.75812
+1,2017,V1 + cresc. + aceleração,46,Casos recentes,118.30862
+1,2017,V1 + cresc. + aceleração,46,Sazonalidade,3.51834
+1,2017,V1 + cresc. + aceleração,46,Crescimento,7.17281
+1,2018,V1 + crescimento,42,Casos recentes,159.44645
+1,2018,V1 + crescimento,42,Sazonalidade,7.50941
+1,2018,V1 + crescimento,42,Crescimento,17.36754
+1,2018,V1 + crescimento,43,Casos recentes,160.80088
+1,2018,V1 + crescimento,43,Sazonalidade,4.37357
+1,2018,V1 + crescimento,43,Crescimento,18.97612
+1,2018,V1 + crescimento,44,Casos recentes,157.30426
+1,2018,V1 + crescimento,44,Sazonalidade,4.87361
+1,2018,V1 + crescimento,44,Crescimento,13.97853
+1,2018,V1 + crescimento,45,Casos recentes,158.99469
+1,2018,V1 + crescimento,45,Sazonalidade,5.00924
+1,2018,V1 + crescimento,45,Crescimento,16.89923
+1,2018,V1 + crescimento,46,Casos recentes,156.94114
+1,2018,V1 + crescimento,46,Sazonalidade,4.50885
+1,2018,V1 + crescimento,46,Crescimento,17.89121
+1,2018,V1 + cresc. + aceleração,42,Casos recentes,168.98164
+1,2018,V1 + cresc. + aceleração,42,Sazonalidade,1.85400
+1,2018,V1 + cresc. + aceleração,42,Crescimento,11.70540
+1,2018,V1 + cresc. + aceleração,43,Casos recentes,171.96108
+1,2018,V1 + cresc. + aceleração,43,Sazonalidade,2.26489
+1,2018,V1 + cresc. + aceleração,43,Crescimento,14.97316
+1,2018,V1 + cresc. + aceleração,44,Casos recentes,166.05815
+1,2018,V1 + cresc. + aceleração,44,Sazonalidade,1.47251
+1,2018,V1 + cresc. + aceleração,44,Crescimento,14.62156
+1,2018,V1 + cresc. + aceleração,45,Casos recentes,157.52232
+1,2018,V1 + cresc. + aceleração,45,Sazonalidade,3.66439
+1,2018,V1 + cresc. + aceleração,45,Crescimento,12.76230
+1,2018,V1 + cresc. + aceleração,46,Casos recentes,172.51062
+1,2018,V1 + cresc. + aceleração,46,Sazonalidade,3.75484
+1,2018,V1 + cresc. + aceleração,46,Crescimento,8.97826
+1,2019,V1 + crescimento,42,Casos recentes,54.31942
+1,2019,V1 + crescimento,42,Sazonalidade,12.83641
+1,2019,V1 + crescimento,42,Crescimento,-4.29077
+1,2019,V1 + crescimento,43,Casos recentes,51.65060
+1,2019,V1 + crescimento,43,Sazonalidade,12.13744
+1,2019,V1 + crescimento,43,Crescimento,-3.42498
+1,2019,V1 + crescimento,44,Casos recentes,54.41592
+1,2019,V1 + crescimento,44,Sazonalidade,9.91849
+1,2019,V1 + crescimento,44,Crescimento,-4.54170
+1,2019,V1 + crescimento,45,Casos recentes,53.38919
+1,2019,V1 + crescimento,45,Sazonalidade,10.65817
+1,2019,V1 + crescimento,45,Crescimento,-2.30706
+1,2019,V1 + crescimento,46,Casos recentes,49.35674
+1,2019,V1 + crescimento,46,Sazonalidade,9.90598
+1,2019,V1 + crescimento,46,Crescimento,-4.99879
+1,2019,V1 + cresc. + aceleração,42,Casos recentes,57.31893
+1,2019,V1 + cresc. + aceleração,42,Sazonalidade,8.40603
+1,2019,V1 + cresc. + aceleração,42,Crescimento,-2.22228
+1,2019,V1 + cresc. + aceleração,43,Casos recentes,48.49537
+1,2019,V1 + cresc. + aceleração,43,Sazonalidade,7.28910
+1,2019,V1 + cresc. + aceleração,43,Crescimento,-2.47816
+1,2019,V1 + cresc. + aceleração,44,Casos recentes,59.79468
+1,2019,V1 + cresc. + aceleração,44,Sazonalidade,8.00185
+1,2019,V1 + cresc. + aceleração,44,Crescimento,-1.96393
+1,2019,V1 + cresc. + aceleração,45,Casos recentes,57.25572
+1,2019,V1 + cresc. + aceleração,45,Sazonalidade,7.81634
+1,2019,V1 + cresc. + aceleração,45,Crescimento,-2.38841
+1,2019,V1 + cresc. + aceleração,46,Casos recentes,52.35680
+1,2019,V1 + cresc. + aceleração,46,Sazonalidade,8.64954
+1,2019,V1 + cresc. + aceleração,46,Crescimento,-1.81225
+1,2020,V1 + crescimento,42,Casos recentes,126.11651
+1,2020,V1 + crescimento,42,Sazonalidade,6.62766
+1,2020,V1 + crescimento,42,Crescimento,7.53972
+1,2020,V1 + crescimento,43,Casos recentes,108.03250
+1,2020,V1 + crescimento,43,Sazonalidade,6.76510
+1,2020,V1 + crescimento,43,Crescimento,5.03749
+1,2020,V1 + crescimento,44,Casos recentes,108.91537
+1,2020,V1 + crescimento,44,Sazonalidade,5.19130
+1,2020,V1 + crescimento,44,Crescimento,7.61732
+1,2020,V1 + crescimento,45,Casos recentes,108.66833
+1,2020,V1 + crescimento,45,Sazonalidade,5.73778
+1,2020,V1 + crescimento,45,Crescimento,8.35321
+1,2020,V1 + crescimento,46,Casos recentes,118.36165
+1,2020,V1 + crescimento,46,Sazonalidade,7.39903
+1,2020,V1 + crescimento,46,Crescimento,8.26458
+1,2020,V1 + cresc. + aceleração,42,Casos recentes,111.46295
+1,2020,V1 + cresc. + aceleração,42,Sazonalidade,5.75358
+1,2020,V1 + cresc. + aceleração,42,Crescimento,3.16719
+1,2020,V1 + cresc. + aceleração,43,Casos recentes,120.43117
+1,2020,V1 + cresc. + aceleração,43,Sazonalidade,6.26494
+1,2020,V1 + cresc. + aceleração,43,Crescimento,4.34787
+1,2020,V1 + cresc. + aceleração,44,Casos recentes,113.36054
+1,2020,V1 + cresc. + aceleração,44,Sazonalidade,4.38036
+1,2020,V1 + cresc. + aceleração,44,Crescimento,5.39855
+1,2020,V1 + cresc. + aceleração,45,Casos recentes,117.28087
+1,2020,V1 + cresc. + aceleração,45,Sazonalidade,6.22833
+1,2020,V1 + cresc. + aceleração,45,Crescimento,4.79030
+1,2020,V1 + cresc. + aceleração,46,Casos recentes,123.24616
+1,2020,V1 + cresc. + aceleração,46,Sazonalidade,6.16771
+1,2020,V1 + cresc. + aceleração,46,Crescimento,1.96516
+1,2021,V1 + crescimento,42,Casos recentes,100.73492
+1,2021,V1 + crescimento,42,Sazonalidade,4.49163
+1,2021,V1 + crescimento,42,Crescimento,-1.63158
+1,2021,V1 + crescimento,43,Casos recentes,93.26510
+1,2021,V1 + crescimento,43,Sazonalidade,2.49449
+1,2021,V1 + crescimento,43,Crescimento,-3.75272
+1,2021,V1 + crescimento,44,Casos recentes,98.20567
+1,2021,V1 + crescimento,44,Sazonalidade,2.62311
+1,2021,V1 + crescimento,44,Crescimento,-3.95230
+1,2021,V1 + crescimento,45,Casos recentes,96.51255
+1,2021,V1 + crescimento,45,Sazonalidade,2.67860
+1,2021,V1 + crescimento,45,Crescimento,-4.13793
+1,2021,V1 + crescimento,46,Casos recentes,105.51821
+1,2021,V1 + crescimento,46,Sazonalidade,7.94125
+1,2021,V1 + crescimento,46,Crescimento,-3.20526
+1,2021,V1 + cresc. + aceleração,42,Casos recentes,95.03897
+1,2021,V1 + cresc. + aceleração,42,Sazonalidade,3.66149
+1,2021,V1 + cresc. + aceleração,42,Crescimento,-6.19097
+1,2021,V1 + cresc. + aceleração,43,Casos recentes,94.26028
+1,2021,V1 + cresc. + aceleração,43,Sazonalidade,3.91432
+1,2021,V1 + cresc. + aceleração,43,Crescimento,-6.27913
+1,2021,V1 + cresc. + aceleração,44,Casos recentes,93.07755
+1,2021,V1 + cresc. + aceleração,44,Sazonalidade,4.83006
+1,2021,V1 + cresc. + aceleração,44,Crescimento,-6.18691
+1,2021,V1 + cresc. + aceleração,45,Casos recentes,101.49690
+1,2021,V1 + cresc. + aceleração,45,Sazonalidade,1.92398
+1,2021,V1 + cresc. + aceleração,45,Crescimento,-4.12209
+1,2021,V1 + cresc. + aceleração,46,Casos recentes,97.37267
+1,2021,V1 + cresc. + aceleração,46,Sazonalidade,4.71475
+1,2021,V1 + cresc. + aceleração,46,Crescimento,-5.03881
+1,2022,V1 + crescimento,42,Casos recentes,187.80928
+1,2022,V1 + crescimento,42,Sazonalidade,13.06561
+1,2022,V1 + crescimento,42,Crescimento,6.02931
+1,2022,V1 + crescimento,43,Casos recentes,191.30755
+1,2022,V1 + crescimento,43,Sazonalidade,10.64974
+1,2022,V1 + crescimento,43,Crescimento,10.08733
+1,2022,V1 + crescimento,44,Casos recentes,198.43814
+1,2022,V1 + crescimento,44,Sazonalidade,15.52236
+1,2022,V1 + crescimento,44,Crescimento,6.48589
+1,2022,V1 + crescimento,45,Casos recentes,186.91286
+1,2022,V1 + crescimento,45,Sazonalidade,13.25594
+1,2022,V1 + crescimento,45,Crescimento,6.43370
+1,2022,V1 + crescimento,46,Casos recentes,192.11415
+1,2022,V1 + crescimento,46,Sazonalidade,12.17706
+1,2022,V1 + crescimento,46,Crescimento,9.80459
+1,2022,V1 + cresc. + aceleração,42,Casos recentes,193.20212
+1,2022,V1 + cresc. + aceleração,42,Sazonalidade,16.74143
+1,2022,V1 + cresc. + aceleração,42,Crescimento,3.85297
+1,2022,V1 + cresc. + aceleração,43,Casos recentes,200.26413
+1,2022,V1 + cresc. + aceleração,43,Sazonalidade,12.66763
+1,2022,V1 + cresc. + aceleração,43,Crescimento,4.41808
+1,2022,V1 + cresc. + aceleração,44,Casos recentes,206.93297
+1,2022,V1 + cresc. + aceleração,44,Sazonalidade,10.41208
+1,2022,V1 + cresc. + aceleração,44,Crescimento,2.38264
+1,2022,V1 + cresc. + aceleração,45,Casos recentes,192.40064
+1,2022,V1 + cresc. + aceleração,45,Sazonalidade,13.86094
+1,2022,V1 + cresc. + aceleração,45,Crescimento,3.47774
+1,2022,V1 + cresc. + aceleração,46,Casos recentes,197.97296
+1,2022,V1 + cresc. + aceleração,46,Sazonalidade,10.87212
+1,2022,V1 + cresc. + aceleração,46,Crescimento,3.46359
+1,2023,V1 + crescimento,42,Casos recentes,221.00718
+1,2023,V1 + crescimento,42,Sazonalidade,1.14370
+1,2023,V1 + crescimento,42,Crescimento,12.92240
+1,2023,V1 + crescimento,43,Casos recentes,205.54284
+1,2023,V1 + crescimento,43,Sazonalidade,1.97985
+1,2023,V1 + crescimento,43,Crescimento,15.25732
+1,2023,V1 + crescimento,44,Casos recentes,208.50168
+1,2023,V1 + crescimento,44,Sazonalidade,-0.20018
+1,2023,V1 + crescimento,44,Crescimento,12.87718
+1,2023,V1 + crescimento,45,Casos recentes,212.47199
+1,2023,V1 + crescimento,45,Sazonalidade,3.37400
+1,2023,V1 + crescimento,45,Crescimento,14.83490
+1,2023,V1 + crescimento,46,Casos recentes,210.72920
+1,2023,V1 + crescimento,46,Sazonalidade,5.26098
+1,2023,V1 + crescimento,46,Crescimento,20.41564
+1,2023,V1 + cresc. + aceleração,42,Casos recentes,221.74002
+1,2023,V1 + cresc. + aceleração,42,Sazonalidade,1.29076
+1,2023,V1 + cresc. + aceleração,42,Crescimento,13.90564
+1,2023,V1 + cresc. + aceleração,43,Casos recentes,229.39837
+1,2023,V1 + cresc. + aceleração,43,Sazonalidade,4.99535
+1,2023,V1 + cresc. + aceleração,43,Crescimento,13.45410
+1,2023,V1 + cresc. + aceleração,44,Casos recentes,223.84927
+1,2023,V1 + cresc. + aceleração,44,Sazonalidade,3.70806
+1,2023,V1 + cresc. + aceleração,44,Crescimento,12.13920
+1,2023,V1 + cresc. + aceleração,45,Casos recentes,223.60162
+1,2023,V1 + cresc. + aceleração,45,Sazonalidade,0.38085
+1,2023,V1 + cresc. + aceleração,45,Crescimento,12.66032
+1,2023,V1 + cresc. + aceleração,46,Casos recentes,218.93564
+1,2023,V1 + cresc. + aceleração,46,Sazonalidade,2.03225
+1,2023,V1 + cresc. + aceleração,46,Crescimento,12.89740
+4,2017,V1 + crescimento,42,Casos recentes,43.46518
+4,2017,V1 + crescimento,42,Sazonalidade,1.33510
+4,2017,V1 + crescimento,42,Crescimento,2.80067
+4,2017,V1 + crescimento,43,Casos recentes,39.95109
+4,2017,V1 + crescimento,43,Sazonalidade,2.04022
+4,2017,V1 + crescimento,43,Crescimento,4.37301
+4,2017,V1 + crescimento,44,Casos recentes,41.11022
+4,2017,V1 + crescimento,44,Sazonalidade,2.72073
+4,2017,V1 + crescimento,44,Crescimento,3.69166
+4,2017,V1 + crescimento,45,Casos recentes,43.54202
+4,2017,V1 + crescimento,45,Sazonalidade,1.69924
+4,2017,V1 + crescimento,45,Crescimento,1.77119
+4,2017,V1 + crescimento,46,Casos recentes,41.27176
+4,2017,V1 + crescimento,46,Sazonalidade,1.28777
+4,2017,V1 + crescimento,46,Crescimento,4.33132
+4,2017,V1 + cresc. + aceleração,42,Casos recentes,42.74243
+4,2017,V1 + cresc. + aceleração,42,Sazonalidade,2.31080
+4,2017,V1 + cresc. + aceleração,42,Crescimento,2.26823
+4,2017,V1 + cresc. + aceleração,43,Casos recentes,45.73773
+4,2017,V1 + cresc. + aceleração,43,Sazonalidade,2.66922
+4,2017,V1 + cresc. + aceleração,43,Crescimento,3.07156
+4,2017,V1 + cresc. + aceleração,44,Casos recentes,44.87146
+4,2017,V1 + cresc. + aceleração,44,Sazonalidade,1.35480
+4,2017,V1 + cresc. + aceleração,44,Crescimento,3.16497
+4,2017,V1 + cresc. + aceleração,45,Casos recentes,43.48333
+4,2017,V1 + cresc. + aceleração,45,Sazonalidade,2.55436
+4,2017,V1 + cresc. + aceleração,45,Crescimento,3.54926
+4,2017,V1 + cresc. + aceleração,46,Casos recentes,41.69117
+4,2017,V1 + cresc. + aceleração,46,Sazonalidade,1.60536
+4,2017,V1 + cresc. + aceleração,46,Crescimento,3.62217
+4,2018,V1 + crescimento,42,Casos recentes,43.19658
+4,2018,V1 + crescimento,42,Sazonalidade,12.60870
+4,2018,V1 + crescimento,42,Crescimento,6.70321
+4,2018,V1 + crescimento,43,Casos recentes,43.62817
+4,2018,V1 + crescimento,43,Sazonalidade,9.62750
+4,2018,V1 + crescimento,43,Crescimento,7.08467
+4,2018,V1 + crescimento,44,Casos recentes,44.57760
+4,2018,V1 + crescimento,44,Sazonalidade,13.12508
+4,2018,V1 + crescimento,44,Crescimento,6.84873
+4,2018,V1 + crescimento,45,Casos recentes,47.86750
+4,2018,V1 + crescimento,45,Sazonalidade,13.92268
+4,2018,V1 + crescimento,45,Crescimento,6.92824
+4,2018,V1 + crescimento,46,Casos recentes,43.53089
+4,2018,V1 + crescimento,46,Sazonalidade,12.73838
+4,2018,V1 + crescimento,46,Crescimento,5.54795
+4,2018,V1 + cresc. + aceleração,42,Casos recentes,47.52979
+4,2018,V1 + cresc. + aceleração,42,Sazonalidade,11.88638
+4,2018,V1 + cresc. + aceleração,42,Crescimento,5.73715
+4,2018,V1 + cresc. + aceleração,43,Casos recentes,49.06095
+4,2018,V1 + cresc. + aceleração,43,Sazonalidade,10.36243
+4,2018,V1 + cresc. + aceleração,43,Crescimento,6.01371
+4,2018,V1 + cresc. + aceleração,44,Casos recentes,47.10971
+4,2018,V1 + cresc. + aceleração,44,Sazonalidade,12.15933
+4,2018,V1 + cresc. + aceleração,44,Crescimento,5.29522
+4,2018,V1 + cresc. + aceleração,45,Casos recentes,49.17434
+4,2018,V1 + cresc. + aceleração,45,Sazonalidade,13.51070
+4,2018,V1 + cresc. + aceleração,45,Crescimento,5.25060
+4,2018,V1 + cresc. + aceleração,46,Casos recentes,45.31377
+4,2018,V1 + cresc. + aceleração,46,Sazonalidade,10.47670
+4,2018,V1 + cresc. + aceleração,46,Crescimento,5.47186
+4,2019,V1 + crescimento,42,Casos recentes,12.96851
+4,2019,V1 + crescimento,42,Sazonalidade,6.98980
+4,2019,V1 + crescimento,42,Crescimento,-1.22395
+4,2019,V1 + crescimento,43,Casos recentes,14.71524
+4,2019,V1 + crescimento,43,Sazonalidade,3.04213
+4,2019,V1 + crescimento,43,Crescimento,-1.37178
+4,2019,V1 + crescimento,44,Casos recentes,17.00788
+4,2019,V1 + crescimento,44,Sazonalidade,5.97055
+4,2019,V1 + crescimento,44,Crescimento,-1.72187
+4,2019,V1 + crescimento,45,Casos recentes,18.83893
+4,2019,V1 + crescimento,45,Sazonalidade,6.25167
+4,2019,V1 + crescimento,45,Crescimento,0.14349
+4,2019,V1 + crescimento,46,Casos recentes,18.32164
+4,2019,V1 + crescimento,46,Sazonalidade,8.68244
+4,2019,V1 + crescimento,46,Crescimento,0.43913
+4,2019,V1 + cresc. + aceleração,42,Casos recentes,17.98409
+4,2019,V1 + cresc. + aceleração,42,Sazonalidade,6.04097
+4,2019,V1 + cresc. + aceleração,42,Crescimento,-1.06779
+4,2019,V1 + cresc. + aceleração,43,Casos recentes,17.99086
+4,2019,V1 + cresc. + aceleração,43,Sazonalidade,4.42685
+4,2019,V1 + cresc. + aceleração,43,Crescimento,-1.99731
+4,2019,V1 + cresc. + aceleração,44,Casos recentes,21.54959
+4,2019,V1 + cresc. + aceleração,44,Sazonalidade,5.98988
+4,2019,V1 + cresc. + aceleração,44,Crescimento,0.22482
+4,2019,V1 + cresc. + aceleração,45,Casos recentes,16.80512
+4,2019,V1 + cresc. + aceleração,45,Sazonalidade,5.11408
+4,2019,V1 + cresc. + aceleração,45,Crescimento,1.53948
+4,2019,V1 + cresc. + aceleração,46,Casos recentes,17.84091
+4,2019,V1 + cresc. + aceleração,46,Sazonalidade,6.43758
+4,2019,V1 + cresc. + aceleração,46,Crescimento,1.18695
+4,2020,V1 + crescimento,42,Casos recentes,39.84255
+4,2020,V1 + crescimento,42,Sazonalidade,10.58373
+4,2020,V1 + crescimento,42,Crescimento,-3.47462
+4,2020,V1 + crescimento,43,Casos recentes,33.74795
+4,2020,V1 + crescimento,43,Sazonalidade,11.46421
+4,2020,V1 + crescimento,43,Crescimento,-1.28882
+4,2020,V1 + crescimento,44,Casos recentes,38.08799
+4,2020,V1 + crescimento,44,Sazonalidade,11.53393
+4,2020,V1 + crescimento,44,Crescimento,-0.93392
+4,2020,V1 + crescimento,45,Casos recentes,33.21359
+4,2020,V1 + crescimento,45,Sazonalidade,13.36601
+4,2020,V1 + crescimento,45,Crescimento,-4.68851
+4,2020,V1 + crescimento,46,Casos recentes,35.94560
+4,2020,V1 + crescimento,46,Sazonalidade,13.44521
+4,2020,V1 + crescimento,46,Crescimento,-1.75539
+4,2020,V1 + cresc. + aceleração,42,Casos recentes,30.46424
+4,2020,V1 + cresc. + aceleração,42,Sazonalidade,10.09566
+4,2020,V1 + cresc. + aceleração,42,Crescimento,-4.87172
+4,2020,V1 + cresc. + aceleração,43,Casos recentes,30.88096
+4,2020,V1 + cresc. + aceleração,43,Sazonalidade,10.55921
+4,2020,V1 + cresc. + aceleração,43,Crescimento,-4.74815
+4,2020,V1 + cresc. + aceleração,44,Casos recentes,30.58646
+4,2020,V1 + cresc. + aceleração,44,Sazonalidade,14.54122
+4,2020,V1 + cresc. + aceleração,44,Crescimento,-5.19462
+4,2020,V1 + cresc. + aceleração,45,Casos recentes,28.65976
+4,2020,V1 + cresc. + aceleração,45,Sazonalidade,13.05608
+4,2020,V1 + cresc. + aceleração,45,Crescimento,-6.87866
+4,2020,V1 + cresc. + aceleração,46,Casos recentes,31.11421
+4,2020,V1 + cresc. + aceleração,46,Sazonalidade,10.18634
+4,2020,V1 + cresc. + aceleração,46,Crescimento,-4.42478
+4,2021,V1 + crescimento,42,Casos recentes,73.04483
+4,2021,V1 + crescimento,42,Sazonalidade,31.07137
+4,2021,V1 + crescimento,42,Crescimento,-4.90838
+4,2021,V1 + crescimento,43,Casos recentes,65.51582
+4,2021,V1 + crescimento,43,Sazonalidade,27.59032
+4,2021,V1 + crescimento,43,Crescimento,-5.58477
+4,2021,V1 + crescimento,44,Casos recentes,67.40122
+4,2021,V1 + crescimento,44,Sazonalidade,32.00718
+4,2021,V1 + crescimento,44,Crescimento,-4.26854
+4,2021,V1 + crescimento,45,Casos recentes,58.49919
+4,2021,V1 + crescimento,45,Sazonalidade,30.90451
+4,2021,V1 + crescimento,45,Crescimento,-7.11661
+4,2021,V1 + crescimento,46,Casos recentes,68.97332
+4,2021,V1 + crescimento,46,Sazonalidade,35.41670
+4,2021,V1 + crescimento,46,Crescimento,-2.61578
+4,2021,V1 + cresc. + aceleração,42,Casos recentes,68.66121
+4,2021,V1 + cresc. + aceleração,42,Sazonalidade,34.82277
+4,2021,V1 + cresc. + aceleração,42,Crescimento,-5.98691
+4,2021,V1 + cresc. + aceleração,43,Casos recentes,64.33429
+4,2021,V1 + cresc. + aceleração,43,Sazonalidade,30.97987
+4,2021,V1 + cresc. + aceleração,43,Crescimento,-8.68243
+4,2021,V1 + cresc. + aceleração,44,Casos recentes,78.25812
+4,2021,V1 + cresc. + aceleração,44,Sazonalidade,34.36311
+4,2021,V1 + cresc. + aceleração,44,Crescimento,-3.55692
+4,2021,V1 + cresc. + aceleração,45,Casos recentes,71.29526
+4,2021,V1 + cresc. + aceleração,45,Sazonalidade,33.84492
+4,2021,V1 + cresc. + aceleração,45,Crescimento,-6.38446
+4,2021,V1 + cresc. + aceleração,46,Casos recentes,62.91383
+4,2021,V1 + cresc. + aceleração,46,Sazonalidade,29.31299
+4,2021,V1 + cresc. + aceleração,46,Crescimento,-8.27589
+4,2022,V1 + crescimento,42,Casos recentes,94.81519
+4,2022,V1 + crescimento,42,Sazonalidade,35.54871
+4,2022,V1 + crescimento,42,Crescimento,2.40692
+4,2022,V1 + crescimento,43,Casos recentes,90.96783
+4,2022,V1 + crescimento,43,Sazonalidade,35.31716
+4,2022,V1 + crescimento,43,Crescimento,2.31663
+4,2022,V1 + crescimento,44,Casos recentes,101.03055
+4,2022,V1 + crescimento,44,Sazonalidade,32.58166
+4,2022,V1 + crescimento,44,Crescimento,1.94912
+4,2022,V1 + crescimento,45,Casos recentes,94.02869
+4,2022,V1 + crescimento,45,Sazonalidade,32.28958
+4,2022,V1 + crescimento,45,Crescimento,1.38222
+4,2022,V1 + crescimento,46,Casos recentes,89.35512
+4,2022,V1 + crescimento,46,Sazonalidade,36.67044
+4,2022,V1 + crescimento,46,Crescimento,-0.83970
+4,2022,V1 + cresc. + aceleração,42,Casos recentes,96.21340
+4,2022,V1 + cresc. + aceleração,42,Sazonalidade,36.88604
+4,2022,V1 + cresc. + aceleração,42,Crescimento,-0.47129
+4,2022,V1 + cresc. + aceleração,43,Casos recentes,106.46071
+4,2022,V1 + cresc. + aceleração,43,Sazonalidade,42.01657
+4,2022,V1 + cresc. + aceleração,43,Crescimento,1.29777
+4,2022,V1 + cresc. + aceleração,44,Casos recentes,97.85337
+4,2022,V1 + cresc. + aceleração,44,Sazonalidade,37.55157
+4,2022,V1 + cresc. + aceleração,44,Crescimento,1.20724
+4,2022,V1 + cresc. + aceleração,45,Casos recentes,99.84256
+4,2022,V1 + cresc. + aceleração,45,Sazonalidade,37.47043
+4,2022,V1 + cresc. + aceleração,45,Crescimento,0.99306
+4,2022,V1 + cresc. + aceleração,46,Casos recentes,93.95646
+4,2022,V1 + cresc. + aceleração,46,Sazonalidade,36.56228
+4,2022,V1 + cresc. + aceleração,46,Crescimento,-0.14993
+4,2023,V1 + crescimento,42,Casos recentes,69.28050
+4,2023,V1 + crescimento,42,Sazonalidade,11.20737
+4,2023,V1 + crescimento,42,Crescimento,6.05755
+4,2023,V1 + crescimento,43,Casos recentes,70.22560
+4,2023,V1 + crescimento,43,Sazonalidade,10.25881
+4,2023,V1 + crescimento,43,Crescimento,5.78194
+4,2023,V1 + crescimento,44,Casos recentes,67.85420
+4,2023,V1 + crescimento,44,Sazonalidade,14.36445
+4,2023,V1 + crescimento,44,Crescimento,5.55568
+4,2023,V1 + crescimento,45,Casos recentes,68.34124
+4,2023,V1 + crescimento,45,Sazonalidade,13.76422
+4,2023,V1 + crescimento,45,Crescimento,5.98683
+4,2023,V1 + crescimento,46,Casos recentes,68.78596
+4,2023,V1 + crescimento,46,Sazonalidade,7.91341
+4,2023,V1 + crescimento,46,Crescimento,4.52400
+4,2023,V1 + cresc. + aceleração,42,Casos recentes,76.30214
+4,2023,V1 + cresc. + aceleração,42,Sazonalidade,14.37730
+4,2023,V1 + cresc. + aceleração,42,Crescimento,4.47623
+4,2023,V1 + cresc. + aceleração,43,Casos recentes,71.33700
+4,2023,V1 + cresc. + aceleração,43,Sazonalidade,11.68684
+4,2023,V1 + cresc. + aceleração,43,Crescimento,2.07736
+4,2023,V1 + cresc. + aceleração,44,Casos recentes,72.57586
+4,2023,V1 + cresc. + aceleração,44,Sazonalidade,13.41547
+4,2023,V1 + cresc. + aceleração,44,Crescimento,4.51848
+4,2023,V1 + cresc. + aceleração,45,Casos recentes,76.29440
+4,2023,V1 + cresc. + aceleração,45,Sazonalidade,13.38637
+4,2023,V1 + cresc. + aceleração,45,Crescimento,4.84994
+4,2023,V1 + cresc. + aceleração,46,Casos recentes,74.76646
+4,2023,V1 + cresc. + aceleração,46,Sazonalidade,12.29522
+4,2023,V1 + cresc. + aceleração,46,Crescimento,4.17283

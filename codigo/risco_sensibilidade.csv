@@ -1,0 +1,17 @@
+versao,h,modelo,eventos,brier,detectados,alarmes_falsos,cruzamentos,cruz_antecipados
+A,1,Persistência,56,0.10448,49,7,7,0
+A,1,Floresta (atual),56,0.06457,50,7,7,2
+A,1,Floresta (V1),56,0.06201,51,7,7,2
+A,1,Combinação,56,0.07709,49,7,7,0
+A,4,Persistência,55,0.16794,44,11,11,0
+A,4,Floresta (atual),55,0.13121,41,9,11,3
+A,4,Floresta (V1),55,0.11711,44,10,11,3
+A,4,Combinação,55,0.12731,44,11,11,0
+B,1,Persistência,58,0.09701,51,6,7,0
+B,1,Floresta (atual),58,0.06476,52,6,7,2
+B,1,Floresta (V1),58,0.06170,53,6,7,2
+B,1,Combinação,58,0.07304,51,6,7,0
+B,4,Persistência,57,0.16794,45,10,12,0
+B,4,Floresta (atual),57,0.13379,41,9,12,3
+B,4,Floresta (V1),57,0.11805,45,10,12,3
+B,4,Combinação,57,0.12783,45,10,12,0

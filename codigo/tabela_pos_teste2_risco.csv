@@ -1,0 +1,41 @@
+h,recorte,modelo,n,eventos,brier,detectados,alarmes_falsos,cruzamentos,cruz_antecipados
+1,teste,Persistência,134,56,0.10448,49,7,7,0
+1,2024,Persistência,52,25,0.13462,21,3,4,0
+1,2025,Persistência,53,9,0.01887,9,1,0,0
+1,2026,Persistência,29,22,0.20690,19,3,3,0
+1,teste,Frequência histórica,134,56,0.20022,19,5,7,0
+1,2024,Frequência histórica,52,25,0.21712,8,0,4,0
+1,2025,Frequência histórica,53,9,0.12245,3,5,0,0
+1,2026,Frequência histórica,29,22,0.31207,8,0,3,0
+1,teste,Floresta (atual),134,56,0.06457,50,7,7,2
+1,2024,Floresta (atual),52,25,0.07843,21,3,4,1
+1,2025,Floresta (atual),53,9,0.01885,9,1,0,0
+1,2026,Floresta (atual),29,22,0.12326,20,3,3,1
+1,teste,Floresta (V1),134,56,0.06201,51,7,7,2
+1,2024,Floresta (V1),52,25,0.07695,22,3,4,1
+1,2025,Floresta (V1),53,9,0.01306,9,1,0,0
+1,2026,Floresta (V1),29,22,0.12469,20,3,3,1
+1,teste,Combinação,134,56,0.07709,49,7,7,0
+1,2024,Combinação,52,25,0.09685,21,3,4,0
+1,2025,Combinação,53,9,0.01527,9,1,0,0
+1,2026,Combinação,29,22,0.15463,19,3,3,0
+4,teste,Persistência,131,55,0.16794,44,11,11,0
+4,2024,Persistência,52,27,0.21154,20,4,7,0
+4,2025,Persistência,53,6,0.07547,6,4,0,0
+4,2026,Persistência,26,22,0.26923,18,3,4,0
+4,teste,Frequência histórica,131,55,0.19969,19,5,11,2
+4,2024,Frequência histórica,52,27,0.23250,8,0,7,1
+4,2025,Frequência histórica,53,6,0.09981,3,5,0,0
+4,2026,Frequência histórica,26,22,0.33769,8,0,4,1
+4,teste,Floresta (atual),131,55,0.13121,41,9,11,3
+4,2024,Floresta (atual),52,27,0.13330,23,3,7,3
+4,2025,Floresta (atual),53,6,0.07334,6,5,0,0
+4,2026,Floresta (atual),26,22,0.24500,12,1,4,0
+4,teste,Floresta (V1),131,55,0.11711,44,10,11,3
+4,2024,Floresta (V1),52,27,0.12478,23,4,7,3
+4,2025,Floresta (V1),53,6,0.05321,6,4,0,0
+4,2026,Floresta (V1),26,22,0.23204,15,2,4,0
+4,teste,Combinação,131,55,0.12731,44,11,11,0
+4,2024,Combinação,52,27,0.15164,20,4,7,0
+4,2025,Combinação,53,6,0.06046,6,4,0,0
+4,2026,Combinação,26,22,0.21490,18,3,4,0

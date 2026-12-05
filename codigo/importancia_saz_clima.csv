@@ -1,0 +1,211 @@
+h,ano,modelo,semente,grupo,imp
+1,2017,Casos,42,Casos recentes,132.94534
+1,2017,Casos,43,Casos recentes,138.19110
+1,2017,Casos,44,Casos recentes,132.47963
+1,2017,Casos,45,Casos recentes,132.47833
+1,2017,Casos,46,Casos recentes,129.80998
+1,2017,Casos + clima,42,Casos recentes,72.06458
+1,2017,Casos + clima,42,Clima,-4.22567
+1,2017,Casos + clima,43,Casos recentes,70.55593
+1,2017,Casos + clima,43,Clima,-4.50373
+1,2017,Casos + clima,44,Casos recentes,71.13322
+1,2017,Casos + clima,44,Clima,-4.85689
+1,2017,Casos + clima,45,Casos recentes,66.85618
+1,2017,Casos + clima,45,Clima,-5.26462
+1,2017,Casos + clima,46,Casos recentes,66.05086
+1,2017,Casos + clima,46,Clima,-4.51801
+1,2018,Casos,42,Casos recentes,212.77574
+1,2018,Casos,43,Casos recentes,206.27896
+1,2018,Casos,44,Casos recentes,207.57207
+1,2018,Casos,45,Casos recentes,215.92507
+1,2018,Casos,46,Casos recentes,196.66983
+1,2018,Casos + clima,42,Casos recentes,148.46253
+1,2018,Casos + clima,42,Clima,1.26826
+1,2018,Casos + clima,43,Casos recentes,149.79966
+1,2018,Casos + clima,43,Clima,4.98703
+1,2018,Casos + clima,44,Casos recentes,143.33797
+1,2018,Casos + clima,44,Clima,5.61419
+1,2018,Casos + clima,45,Casos recentes,152.17308
+1,2018,Casos + clima,45,Clima,3.22821
+1,2018,Casos + clima,46,Casos recentes,149.73409
+1,2018,Casos + clima,46,Clima,2.03457
+1,2019,Casos,42,Casos recentes,59.76770
+1,2019,Casos,43,Casos recentes,67.14271
+1,2019,Casos,44,Casos recentes,65.96775
+1,2019,Casos,45,Casos recentes,66.48800
+1,2019,Casos,46,Casos recentes,67.57900
+1,2019,Casos + clima,42,Casos recentes,50.69004
+1,2019,Casos + clima,42,Clima,5.81863
+1,2019,Casos + clima,43,Casos recentes,50.92050
+1,2019,Casos + clima,43,Clima,3.77403
+1,2019,Casos + clima,44,Casos recentes,52.72097
+1,2019,Casos + clima,44,Clima,5.88081
+1,2019,Casos + clima,45,Casos recentes,51.07504
+1,2019,Casos + clima,45,Clima,5.13729
+1,2019,Casos + clima,46,Casos recentes,53.37109
+1,2019,Casos + clima,46,Clima,6.73542
+1,2020,Casos,42,Casos recentes,119.09906
+1,2020,Casos,43,Casos recentes,114.19453
+1,2020,Casos,44,Casos recentes,112.16962
+1,2020,Casos,45,Casos recentes,119.69672
+1,2020,Casos,46,Casos recentes,113.32655
+1,2020,Casos + clima,42,Casos recentes,108.77103
+1,2020,Casos + clima,42,Clima,0.71548
+1,2020,Casos + clima,43,Casos recentes,99.99268
+1,2020,Casos + clima,43,Clima,0.67889
+1,2020,Casos + clima,44,Casos recentes,110.11004
+1,2020,Casos + clima,44,Clima,1.09428
+1,2020,Casos + clima,45,Casos recentes,104.57511
+1,2020,Casos + clima,45,Clima,1.25562
+1,2020,Casos + clima,46,Casos recentes,108.72010
+1,2020,Casos + clima,46,Clima,1.80083
+1,2021,Casos,42,Casos recentes,108.41839
+1,2021,Casos,43,Casos recentes,111.69579
+1,2021,Casos,44,Casos recentes,117.08311
+1,2021,Casos,45,Casos recentes,110.75617
+1,2021,Casos,46,Casos recentes,112.83035
+1,2021,Casos + clima,42,Casos recentes,116.42225
+1,2021,Casos + clima,42,Clima,-2.25052
+1,2021,Casos + clima,43,Casos recentes,112.84515
+1,2021,Casos + clima,43,Clima,1.21186
+1,2021,Casos + clima,44,Casos recentes,118.78487
+1,2021,Casos + clima,44,Clima,1.60697
+1,2021,Casos + clima,45,Casos recentes,116.52407
+1,2021,Casos + clima,45,Clima,2.75141
+1,2021,Casos + clima,46,Casos recentes,118.31389
+1,2021,Casos + clima,46,Clima,0.17256
+1,2022,Casos,42,Casos recentes,205.40414
+1,2022,Casos,43,Casos recentes,202.38523
+1,2022,Casos,44,Casos recentes,196.99908
+1,2022,Casos,45,Casos recentes,204.99019
+1,2022,Casos,46,Casos recentes,202.12762
+1,2022,Casos + clima,42,Casos recentes,188.58463
+1,2022,Casos + clima,42,Clima,9.70454
+1,2022,Casos + clima,43,Casos recentes,186.71992
+1,2022,Casos + clima,43,Clima,10.36671
+1,2022,Casos + clima,44,Casos recentes,183.90713
+1,2022,Casos + clima,44,Clima,9.33956
+1,2022,Casos + clima,45,Casos recentes,185.20086
+1,2022,Casos + clima,45,Clima,8.33047
+1,2022,Casos + clima,46,Casos recentes,186.53858
+1,2022,Casos + clima,46,Clima,8.06064
+1,2023,Casos,42,Casos recentes,217.97537
+1,2023,Casos,43,Casos recentes,234.12757
+1,2023,Casos,44,Casos recentes,231.08347
+1,2023,Casos,45,Casos recentes,218.49861
+1,2023,Casos,46,Casos recentes,232.32597
+1,2023,Casos + clima,42,Casos recentes,211.67745
+1,2023,Casos + clima,42,Clima,2.96621
+1,2023,Casos + clima,43,Casos recentes,208.26468
+1,2023,Casos + clima,43,Clima,3.30590
+1,2023,Casos + clima,44,Casos recentes,223.47143
+1,2023,Casos + clima,44,Clima,5.94883
+1,2023,Casos + clima,45,Casos recentes,218.03770
+1,2023,Casos + clima,45,Clima,7.12216
+1,2023,Casos + clima,46,Casos recentes,211.06191
+1,2023,Casos + clima,46,Clima,3.43106
+4,2017,Casos,42,Casos recentes,46.37409
+4,2017,Casos,43,Casos recentes,43.54585
+4,2017,Casos,44,Casos recentes,48.95826
+4,2017,Casos,45,Casos recentes,46.03609
+4,2017,Casos,46,Casos recentes,48.63083
+4,2017,Casos + clima,42,Casos recentes,16.77417
+4,2017,Casos + clima,42,Clima,-7.67914
+4,2017,Casos + clima,43,Casos recentes,16.73081
+4,2017,Casos + clima,43,Clima,-9.99616
+4,2017,Casos + clima,44,Casos recentes,19.36547
+4,2017,Casos + clima,44,Clima,-8.43984
+4,2017,Casos + clima,45,Casos recentes,17.91365
+4,2017,Casos + clima,45,Clima,-8.74662
+4,2017,Casos + clima,46,Casos recentes,17.94297
+4,2017,Casos + clima,46,Clima,-9.50061
+4,2018,Casos,42,Casos recentes,40.83872
+4,2018,Casos,43,Casos recentes,43.64369
+4,2018,Casos,44,Casos recentes,41.08901
+4,2018,Casos,45,Casos recentes,44.00721
+4,2018,Casos,46,Casos recentes,43.77110
+4,2018,Casos + clima,42,Casos recentes,48.96631
+4,2018,Casos + clima,42,Clima,6.57547
+4,2018,Casos + clima,43,Casos recentes,50.22668
+4,2018,Casos + clima,43,Clima,4.70943
+4,2018,Casos + clima,44,Casos recentes,50.38033
+4,2018,Casos + clima,44,Clima,5.95534
+4,2018,Casos + clima,45,Casos recentes,52.46963
+4,2018,Casos + clima,45,Clima,5.63733
+4,2018,Casos + clima,46,Casos recentes,50.21214
+4,2018,Casos + clima,46,Clima,5.92427
+4,2019,Casos,42,Casos recentes,23.54507
+4,2019,Casos,43,Casos recentes,23.10114
+4,2019,Casos,44,Casos recentes,26.01514
+4,2019,Casos,45,Casos recentes,21.18165
+4,2019,Casos,46,Casos recentes,25.45201
+4,2019,Casos + clima,42,Casos recentes,11.99600
+4,2019,Casos + clima,42,Clima,5.50158
+4,2019,Casos + clima,43,Casos recentes,13.63590
+4,2019,Casos + clima,43,Clima,5.19511
+4,2019,Casos + clima,44,Casos recentes,11.20304
+4,2019,Casos + clima,44,Clima,4.64368
+4,2019,Casos + clima,45,Casos recentes,10.97638
+4,2019,Casos + clima,45,Clima,2.57375
+4,2019,Casos + clima,46,Casos recentes,12.11491
+4,2019,Casos + clima,46,Clima,5.21702
+4,2020,Casos,42,Casos recentes,40.11861
+4,2020,Casos,43,Casos recentes,39.64236
+4,2020,Casos,44,Casos recentes,39.98500
+4,2020,Casos,45,Casos recentes,39.54122
+4,2020,Casos,46,Casos recentes,41.59766
+4,2020,Casos + clima,42,Casos recentes,20.64406
+4,2020,Casos + clima,42,Clima,-1.70469
+4,2020,Casos + clima,43,Casos recentes,21.57180
+4,2020,Casos + clima,43,Clima,-1.11884
+4,2020,Casos + clima,44,Casos recentes,23.29966
+4,2020,Casos + clima,44,Clima,0.89922
+4,2020,Casos + clima,45,Casos recentes,24.21626
+4,2020,Casos + clima,45,Clima,-0.04498
+4,2020,Casos + clima,46,Casos recentes,24.73174
+4,2020,Casos + clima,46,Clima,-0.18884
+4,2021,Casos,42,Casos recentes,56.32155
+4,2021,Casos,43,Casos recentes,51.71833
+4,2021,Casos,44,Casos recentes,52.22802
+4,2021,Casos,45,Casos recentes,58.74250
+4,2021,Casos,46,Casos recentes,56.75599
+4,2021,Casos + clima,42,Casos recentes,60.95926
+4,2021,Casos + clima,42,Clima,15.68809
+4,2021,Casos + clima,43,Casos recentes,64.01955
+4,2021,Casos + clima,43,Clima,15.36953
+4,2021,Casos + clima,44,Casos recentes,62.08685
+4,2021,Casos + clima,44,Clima,14.53070
+4,2021,Casos + clima,45,Casos recentes,65.46635
+4,2021,Casos + clima,45,Clima,16.26064
+4,2021,Casos + clima,46,Casos recentes,63.34213
+4,2021,Casos + clima,46,Clima,17.29007
+4,2022,Casos,42,Casos recentes,78.18184
+4,2022,Casos,43,Casos recentes,76.84027
+4,2022,Casos,44,Casos recentes,75.99246
+4,2022,Casos,45,Casos recentes,79.97838
+4,2022,Casos,46,Casos recentes,71.03061
+4,2022,Casos + clima,42,Casos recentes,65.32068
+4,2022,Casos + clima,42,Clima,14.84203
+4,2022,Casos + clima,43,Casos recentes,64.17269
+4,2022,Casos + clima,43,Clima,12.41402
+4,2022,Casos + clima,44,Casos recentes,60.57925
+4,2022,Casos + clima,44,Clima,11.83564
+4,2022,Casos + clima,45,Casos recentes,63.74859
+4,2022,Casos + clima,45,Clima,10.18263
+4,2022,Casos + clima,46,Casos recentes,61.38273
+4,2022,Casos + clima,46,Clima,12.90734
+4,2023,Casos,42,Casos recentes,83.19398
+4,2023,Casos,43,Casos recentes,84.81032
+4,2023,Casos,44,Casos recentes,83.06716
+4,2023,Casos,45,Casos recentes,87.57769
+4,2023,Casos,46,Casos recentes,86.07783
+4,2023,Casos + clima,42,Casos recentes,57.75327
+4,2023,Casos + clima,42,Clima,3.88662
+4,2023,Casos + clima,43,Casos recentes,50.06067
+4,2023,Casos + clima,43,Clima,3.19512
+4,2023,Casos + clima,44,Casos recentes,59.18425
+4,2023,Casos + clima,44,Clima,4.85443
+4,2023,Casos + clima,45,Casos recentes,60.23267
+4,2023,Casos + clima,45,Clima,3.83688
+4,2023,Casos + clima,46,Casos recentes,55.42441
+4,2023,Casos + clima,46,Clima,1.41537

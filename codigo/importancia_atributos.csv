@@ -1,0 +1,897 @@
+h,ano,modelo,atributo,imp
+1,2017,Original,casos_lag1,61.42562
+1,2017,Original,casos_lag2,31.07294
+1,2017,Original,casos_lag3,14.59089
+1,2017,Original,casos_lag4,0.87754
+1,2017,Original,casos_lag5,0.71264
+1,2017,Original,casos_lag6,-0.38580
+1,2017,Original,casos_lag7,1.93906
+1,2017,Original,casos_lag8,0.62105
+1,2017,Original,sin52,0.32668
+1,2017,Original,cos52,3.37160
+1,2017,Original com clima,casos_lag1,36.10714
+1,2017,Original com clima,casos_lag2,19.33430
+1,2017,Original com clima,casos_lag3,7.97774
+1,2017,Original com clima,casos_lag4,1.57929
+1,2017,Original com clima,casos_lag5,1.17918
+1,2017,Original com clima,casos_lag6,0.27285
+1,2017,Original com clima,casos_lag7,0.89894
+1,2017,Original com clima,casos_lag8,-0.01944
+1,2017,Original com clima,sin52,-0.23375
+1,2017,Original com clima,cos52,0.78832
+1,2017,Original com clima,tempmed_lag0,0.31314
+1,2017,Original com clima,tempmed_lag4,0.10937
+1,2017,Original com clima,umidmed_lag2,0.96274
+1,2017,Original com clima,umidmed_lag5,-2.03470
+1,2017,Original com clima,chuva_4s_lag8,-1.47603
+1,2017,Original com clima,chuva_4s_lag10,-4.18441
+1,2017,V1,casos_lag1,72.69280
+1,2017,V1,casos_lag2,34.35379
+1,2017,V1,casos_lag3,13.07534
+1,2017,V1,casos_lag4,-1.88804
+1,2017,V1,sin52,-0.37248
+1,2017,V1,cos52,4.40776
+1,2017,V2,casos_lag1,42.84085
+1,2017,V2,casos_lag2,25.08093
+1,2017,V2,casos_lag3,13.09182
+1,2017,V2,casos_lag4,3.59030
+1,2017,V2,sin52,-0.32390
+1,2017,V2,cos52,0.74808
+1,2017,V2,chuva_4s_lag4,0.16373
+1,2017,V2,chuva_8s,2.80607
+1,2017,V2,sem_chuvosas_8s,2.08277
+1,2017,V2,sem_desde_inicio_chuvas,-1.06984
+1,2017,V2,tempmed_4s,1.96766
+1,2017,V2,tempmed_lag4,0.84365
+1,2017,V2,tempmin_4s,1.71038
+1,2017,V2,umidmed_4s,2.20042
+1,2017,V2,umidmed_lag4,0.75305
+1,2017,V2,umidmin_4s,-0.34925
+1,2017,V3,casos_lag1,41.20820
+1,2017,V3,casos_lag2,22.59061
+1,2017,V3,casos_lag3,11.53039
+1,2017,V3,casos_lag4,3.03982
+1,2017,V3,sin52,-1.22675
+1,2017,V3,cos52,1.62067
+1,2017,V3,chuva_4s_lag4,-0.55650
+1,2017,V3,chuva_8s,-0.00222
+1,2017,V3,sem_chuvosas_8s,-0.68764
+1,2017,V3,sem_desde_inicio_chuvas,0.16610
+1,2017,V3,tempmed_4s,2.33504
+1,2017,V3,tempmed_lag4,0.06208
+1,2017,V3,tempmin_4s,0.50269
+1,2017,V3,umidmed_4s,0.01333
+1,2017,V3,umidmed_lag4,0.15740
+1,2017,V3,umidmin_4s,-0.38785
+1,2018,Original,casos_lag1,58.43921
+1,2018,Original,casos_lag2,20.80002
+1,2018,Original,casos_lag3,5.91792
+1,2018,Original,casos_lag4,1.24281
+1,2018,Original,casos_lag5,-0.54841
+1,2018,Original,casos_lag6,-0.55581
+1,2018,Original,casos_lag7,-1.47766
+1,2018,Original,casos_lag8,-5.17058
+1,2018,Original,sin52,-0.31206
+1,2018,Original,cos52,5.18307
+1,2018,Original com clima,casos_lag1,46.50485
+1,2018,Original com clima,casos_lag2,18.88456
+1,2018,Original com clima,casos_lag3,6.40543
+1,2018,Original com clima,casos_lag4,0.36622
+1,2018,Original com clima,casos_lag5,-0.34320
+1,2018,Original com clima,casos_lag6,-0.47502
+1,2018,Original com clima,casos_lag7,-1.25807
+1,2018,Original com clima,casos_lag8,-3.20062
+1,2018,Original com clima,sin52,-1.26354
+1,2018,Original com clima,cos52,3.30835
+1,2018,Original com clima,tempmed_lag0,0.23920
+1,2018,Original com clima,tempmed_lag4,0.73004
+1,2018,Original com clima,umidmed_lag2,-0.08296
+1,2018,Original com clima,umidmed_lag5,0.73306
+1,2018,Original com clima,chuva_4s_lag8,-0.22382
+1,2018,Original com clima,chuva_4s_lag10,-0.84081
+1,2018,V1,casos_lag1,79.22469
+1,2018,V1,casos_lag2,25.16339
+1,2018,V1,casos_lag3,5.47112
+1,2018,V1,casos_lag4,2.74797
+1,2018,V1,sin52,-1.96649
+1,2018,V1,cos52,6.63552
+1,2018,V2,casos_lag1,48.89840
+1,2018,V2,casos_lag2,17.49688
+1,2018,V2,casos_lag3,2.73133
+1,2018,V2,casos_lag4,-0.41926
+1,2018,V2,sin52,-0.64719
+1,2018,V2,cos52,2.18307
+1,2018,V2,chuva_4s_lag4,0.34009
+1,2018,V2,chuva_8s,-1.69859
+1,2018,V2,sem_chuvosas_8s,0.41466
+1,2018,V2,sem_desde_inicio_chuvas,-0.50274
+1,2018,V2,tempmed_4s,1.74977
+1,2018,V2,tempmed_lag4,0.06208
+1,2018,V2,tempmin_4s,1.25631
+1,2018,V2,umidmed_4s,-1.64762
+1,2018,V2,umidmed_lag4,0.72227
+1,2018,V2,umidmin_4s,-0.05415
+1,2018,V3,casos_lag1,45.08049
+1,2018,V3,casos_lag2,19.95939
+1,2018,V3,casos_lag3,5.26449
+1,2018,V3,casos_lag4,-0.21443
+1,2018,V3,sin52,-0.96036
+1,2018,V3,cos52,4.20578
+1,2018,V3,chuva_4s_lag4,0.67767
+1,2018,V3,chuva_8s,-0.20793
+1,2018,V3,sem_chuvosas_8s,0.14107
+1,2018,V3,sem_desde_inicio_chuvas,-0.85568
+1,2018,V3,tempmed_4s,2.05602
+1,2018,V3,tempmed_lag4,-0.25417
+1,2018,V3,tempmin_4s,2.95638
+1,2018,V3,umidmed_4s,-0.85309
+1,2018,V3,umidmed_lag4,0.40344
+1,2018,V3,umidmin_4s,0.29434
+1,2019,Original,casos_lag1,5.56111
+1,2019,Original,casos_lag2,0.85598
+1,2019,Original,casos_lag3,-2.55997
+1,2019,Original,casos_lag4,-1.98425
+1,2019,Original,casos_lag5,-0.86371
+1,2019,Original,casos_lag6,-3.49666
+1,2019,Original,casos_lag7,1.58040
+1,2019,Original,casos_lag8,-0.68695
+1,2019,Original,sin52,4.50059
+1,2019,Original,cos52,1.73767
+1,2019,Original com clima,casos_lag1,7.61598
+1,2019,Original com clima,casos_lag2,4.01341
+1,2019,Original com clima,casos_lag3,-0.71855
+1,2019,Original com clima,casos_lag4,-0.74088
+1,2019,Original com clima,casos_lag5,-0.52487
+1,2019,Original com clima,casos_lag6,-2.31460
+1,2019,Original com clima,casos_lag7,0.87785
+1,2019,Original com clima,casos_lag8,-0.43830
+1,2019,Original com clima,sin52,2.68967
+1,2019,Original com clima,cos52,1.03727
+1,2019,Original com clima,tempmed_lag0,0.14452
+1,2019,Original com clima,tempmed_lag4,-1.35673
+1,2019,Original com clima,umidmed_lag2,0.83003
+1,2019,Original com clima,umidmed_lag5,2.30130
+1,2019,Original com clima,chuva_4s_lag8,-0.38160
+1,2019,Original com clima,chuva_4s_lag10,-0.84725
+1,2019,V1,casos_lag1,16.16975
+1,2019,V1,casos_lag2,4.99794
+1,2019,V1,casos_lag3,3.31751
+1,2019,V1,casos_lag4,0.91190
+1,2019,V1,sin52,14.15395
+1,2019,V1,cos52,0.74047
+1,2019,V2,casos_lag1,3.25563
+1,2019,V2,casos_lag2,0.27736
+1,2019,V2,casos_lag3,-1.62442
+1,2019,V2,casos_lag4,-2.01981
+1,2019,V2,sin52,1.97944
+1,2019,V2,cos52,0.79525
+1,2019,V2,chuva_4s_lag4,1.89282
+1,2019,V2,chuva_8s,-1.34297
+1,2019,V2,sem_chuvosas_8s,-2.94148
+1,2019,V2,sem_desde_inicio_chuvas,1.84034
+1,2019,V2,tempmed_4s,0.69355
+1,2019,V2,tempmed_lag4,-0.75408
+1,2019,V2,tempmin_4s,1.18670
+1,2019,V2,umidmed_4s,0.29847
+1,2019,V2,umidmed_lag4,2.10179
+1,2019,V2,umidmin_4s,-0.29049
+1,2019,V3,casos_lag1,6.02128
+1,2019,V3,casos_lag2,3.01033
+1,2019,V3,casos_lag3,1.95460
+1,2019,V3,casos_lag4,-0.92123
+1,2019,V3,sin52,4.27065
+1,2019,V3,cos52,-0.09442
+1,2019,V3,chuva_4s_lag4,2.08398
+1,2019,V3,chuva_8s,1.86404
+1,2019,V3,sem_chuvosas_8s,0.15009
+1,2019,V3,sem_desde_inicio_chuvas,0.16719
+1,2019,V3,tempmed_4s,-0.06215
+1,2019,V3,tempmed_lag4,0.25522
+1,2019,V3,tempmin_4s,-1.26757
+1,2019,V3,umidmed_4s,-0.14630
+1,2019,V3,umidmed_lag4,-0.83066
+1,2019,V3,umidmin_4s,0.33845
+1,2020,Original,casos_lag1,28.77576
+1,2020,Original,casos_lag2,3.04100
+1,2020,Original,casos_lag3,-1.82541
+1,2020,Original,casos_lag4,-2.19034
+1,2020,Original,casos_lag5,-0.92615
+1,2020,Original,casos_lag6,-2.38999
+1,2020,Original,casos_lag7,-1.97374
+1,2020,Original,casos_lag8,-1.65744
+1,2020,Original,sin52,1.44449
+1,2020,Original,cos52,4.10001
+1,2020,Original com clima,casos_lag1,27.09584
+1,2020,Original com clima,casos_lag2,3.82642
+1,2020,Original com clima,casos_lag3,-1.71897
+1,2020,Original com clima,casos_lag4,-2.29274
+1,2020,Original com clima,casos_lag5,-0.94698
+1,2020,Original com clima,casos_lag6,-1.81087
+1,2020,Original com clima,casos_lag7,-2.12676
+1,2020,Original com clima,casos_lag8,-1.41909
+1,2020,Original com clima,sin52,1.56388
+1,2020,Original com clima,cos52,3.65476
+1,2020,Original com clima,tempmed_lag0,0.17578
+1,2020,Original com clima,tempmed_lag4,-0.47819
+1,2020,Original com clima,umidmed_lag2,0.38700
+1,2020,Original com clima,umidmed_lag5,1.72812
+1,2020,Original com clima,chuva_4s_lag8,0.70796
+1,2020,Original com clima,chuva_4s_lag10,-0.41208
+1,2020,V1,casos_lag1,41.27492
+1,2020,V1,casos_lag2,5.62009
+1,2020,V1,casos_lag3,0.34209
+1,2020,V1,casos_lag4,0.56241
+1,2020,V1,sin52,3.00110
+1,2020,V1,cos52,7.84451
+1,2020,V2,casos_lag1,31.31848
+1,2020,V2,casos_lag2,6.76249
+1,2020,V2,casos_lag3,-1.41076
+1,2020,V2,casos_lag4,-1.53080
+1,2020,V2,sin52,2.20821
+1,2020,V2,cos52,2.04009
+1,2020,V2,chuva_4s_lag4,0.17965
+1,2020,V2,chuva_8s,0.02823
+1,2020,V2,sem_chuvosas_8s,-0.06405
+1,2020,V2,sem_desde_inicio_chuvas,0.89444
+1,2020,V2,tempmed_4s,0.48679
+1,2020,V2,tempmed_lag4,-0.28534
+1,2020,V2,tempmin_4s,-0.18618
+1,2020,V2,umidmed_4s,0.45064
+1,2020,V2,umidmed_lag4,1.16441
+1,2020,V2,umidmin_4s,0.74043
+1,2020,V3,casos_lag1,34.41662
+1,2020,V3,casos_lag2,6.41488
+1,2020,V3,casos_lag3,-0.08143
+1,2020,V3,casos_lag4,-2.61843
+1,2020,V3,sin52,2.01907
+1,2020,V3,cos52,2.87602
+1,2020,V3,chuva_4s_lag4,-0.90267
+1,2020,V3,chuva_8s,-0.04331
+1,2020,V3,sem_chuvosas_8s,-2.08734
+1,2020,V3,sem_desde_inicio_chuvas,-0.21422
+1,2020,V3,tempmed_4s,-0.17791
+1,2020,V3,tempmed_lag4,-0.12307
+1,2020,V3,tempmin_4s,0.01079
+1,2020,V3,umidmed_4s,0.31730
+1,2020,V3,umidmed_lag4,-0.14444
+1,2020,V3,umidmin_4s,0.64105
+1,2021,Original,casos_lag1,28.98025
+1,2021,Original,casos_lag2,8.26166
+1,2021,Original,casos_lag3,3.55954
+1,2021,Original,casos_lag4,-0.38178
+1,2021,Original,casos_lag5,0.91591
+1,2021,Original,casos_lag6,-0.82207
+1,2021,Original,casos_lag7,0.00713
+1,2021,Original,casos_lag8,1.88920
+1,2021,Original,sin52,5.97390
+1,2021,Original,cos52,2.31807
+1,2021,Original com clima,casos_lag1,25.02474
+1,2021,Original com clima,casos_lag2,8.09609
+1,2021,Original com clima,casos_lag3,3.03877
+1,2021,Original com clima,casos_lag4,0.22047
+1,2021,Original com clima,casos_lag5,0.71673
+1,2021,Original com clima,casos_lag6,-1.35827
+1,2021,Original com clima,casos_lag7,-0.65574
+1,2021,Original com clima,casos_lag8,0.86417
+1,2021,Original com clima,sin52,6.36969
+1,2021,Original com clima,cos52,1.09544
+1,2021,Original com clima,tempmed_lag0,-0.36574
+1,2021,Original com clima,tempmed_lag4,-0.23578
+1,2021,Original com clima,umidmed_lag2,-0.21101
+1,2021,Original com clima,umidmed_lag5,-1.18207
+1,2021,Original com clima,chuva_4s_lag8,-0.05002
+1,2021,Original com clima,chuva_4s_lag10,-0.01083
+1,2021,V1,casos_lag1,24.54064
+1,2021,V1,casos_lag2,4.93686
+1,2021,V1,casos_lag3,4.65983
+1,2021,V1,casos_lag4,-0.64735
+1,2021,V1,sin52,4.07258
+1,2021,V1,cos52,1.04263
+1,2021,V2,casos_lag1,21.23822
+1,2021,V2,casos_lag2,8.00028
+1,2021,V2,casos_lag3,3.31094
+1,2021,V2,casos_lag4,1.16643
+1,2021,V2,sin52,1.88679
+1,2021,V2,cos52,-0.40251
+1,2021,V2,chuva_4s_lag4,0.01807
+1,2021,V2,chuva_8s,-1.03736
+1,2021,V2,sem_chuvosas_8s,-0.68935
+1,2021,V2,sem_desde_inicio_chuvas,-0.18392
+1,2021,V2,tempmed_4s,-0.11246
+1,2021,V2,tempmed_lag4,-0.78158
+1,2021,V2,tempmin_4s,-0.48459
+1,2021,V2,umidmed_4s,-0.52613
+1,2021,V2,umidmed_lag4,-2.84297
+1,2021,V2,umidmin_4s,-0.22925
+1,2021,V3,casos_lag1,25.06606
+1,2021,V3,casos_lag2,8.10289
+1,2021,V3,casos_lag3,3.64426
+1,2021,V3,casos_lag4,0.31304
+1,2021,V3,sin52,3.27524
+1,2021,V3,cos52,-0.57923
+1,2021,V3,chuva_4s_lag4,1.75263
+1,2021,V3,chuva_8s,-0.31417
+1,2021,V3,sem_chuvosas_8s,-0.90951
+1,2021,V3,sem_desde_inicio_chuvas,-0.20923
+1,2021,V3,tempmed_4s,0.22668
+1,2021,V3,tempmed_lag4,-1.02770
+1,2021,V3,tempmin_4s,-0.07697
+1,2021,V3,umidmed_4s,2.35491
+1,2021,V3,umidmed_lag4,-0.89992
+1,2021,V3,umidmin_4s,-0.24330
+1,2022,Original,casos_lag1,79.97207
+1,2022,Original,casos_lag2,21.22276
+1,2022,Original,casos_lag3,6.39986
+1,2022,Original,casos_lag4,4.00712
+1,2022,Original,casos_lag5,-0.81115
+1,2022,Original,casos_lag6,1.11953
+1,2022,Original,casos_lag7,0.83501
+1,2022,Original,casos_lag8,-2.53437
+1,2022,Original,sin52,7.12438
+1,2022,Original,cos52,6.17270
+1,2022,Original com clima,casos_lag1,62.87502
+1,2022,Original com clima,casos_lag2,18.87577
+1,2022,Original com clima,casos_lag3,6.44521
+1,2022,Original com clima,casos_lag4,2.79937
+1,2022,Original com clima,casos_lag5,-0.36898
+1,2022,Original com clima,casos_lag6,0.01948
+1,2022,Original com clima,casos_lag7,0.01463
+1,2022,Original com clima,casos_lag8,-1.00389
+1,2022,Original com clima,sin52,4.53764
+1,2022,Original com clima,cos52,2.88604
+1,2022,Original com clima,tempmed_lag0,0.05610
+1,2022,Original com clima,tempmed_lag4,1.09142
+1,2022,Original com clima,umidmed_lag2,1.00611
+1,2022,Original com clima,umidmed_lag5,-1.67467
+1,2022,Original com clima,chuva_4s_lag8,0.61518
+1,2022,Original com clima,chuva_4s_lag10,0.00818
+1,2022,V1,casos_lag1,84.27268
+1,2022,V1,casos_lag2,17.61104
+1,2022,V1,casos_lag3,5.45111
+1,2022,V1,casos_lag4,5.15917
+1,2022,V1,sin52,7.93713
+1,2022,V1,cos52,9.80506
+1,2022,V2,casos_lag1,79.07709
+1,2022,V2,casos_lag2,27.16560
+1,2022,V2,casos_lag3,10.52381
+1,2022,V2,casos_lag4,6.46142
+1,2022,V2,sin52,5.02962
+1,2022,V2,cos52,3.18797
+1,2022,V2,chuva_4s_lag4,0.65659
+1,2022,V2,chuva_8s,2.44530
+1,2022,V2,sem_chuvosas_8s,3.47183
+1,2022,V2,sem_desde_inicio_chuvas,2.76817
+1,2022,V2,tempmed_4s,2.03709
+1,2022,V2,tempmed_lag4,0.38209
+1,2022,V2,tempmin_4s,1.26742
+1,2022,V2,umidmed_4s,-0.16587
+1,2022,V2,umidmed_lag4,0.42164
+1,2022,V2,umidmin_4s,-0.33075
+1,2022,V3,casos_lag1,75.35901
+1,2022,V3,casos_lag2,25.15709
+1,2022,V3,casos_lag3,11.82326
+1,2022,V3,casos_lag4,7.34092
+1,2022,V3,sin52,7.14251
+1,2022,V3,cos52,5.82114
+1,2022,V3,chuva_4s_lag4,-1.65150
+1,2022,V3,chuva_8s,-0.86502
+1,2022,V3,sem_chuvosas_8s,1.23828
+1,2022,V3,sem_desde_inicio_chuvas,-0.32973
+1,2022,V3,tempmed_4s,0.11274
+1,2022,V3,tempmed_lag4,0.35319
+1,2022,V3,tempmin_4s,1.31251
+1,2022,V3,umidmed_4s,0.26403
+1,2022,V3,umidmed_lag4,-0.43070
+1,2022,V3,umidmin_4s,-0.57356
+1,2023,Original,casos_lag1,90.35344
+1,2023,Original,casos_lag2,43.01867
+1,2023,Original,casos_lag3,15.71957
+1,2023,Original,casos_lag4,4.76603
+1,2023,Original,casos_lag5,2.09805
+1,2023,Original,casos_lag6,-1.03272
+1,2023,Original,casos_lag7,-0.27400
+1,2023,Original,casos_lag8,2.00823
+1,2023,Original,sin52,-0.05319
+1,2023,Original,cos52,2.61101
+1,2023,Original com clima,casos_lag1,77.78749
+1,2023,Original com clima,casos_lag2,37.09984
+1,2023,Original com clima,casos_lag3,14.21591
+1,2023,Original com clima,casos_lag4,3.89857
+1,2023,Original com clima,casos_lag5,3.04078
+1,2023,Original com clima,casos_lag6,-0.55728
+1,2023,Original com clima,casos_lag7,-0.45035
+1,2023,Original com clima,casos_lag8,0.92159
+1,2023,Original com clima,sin52,-0.56918
+1,2023,Original com clima,cos52,2.12660
+1,2023,Original com clima,tempmed_lag0,1.74306
+1,2023,Original com clima,tempmed_lag4,0.68043
+1,2023,Original com clima,umidmed_lag2,1.19583
+1,2023,Original com clima,umidmed_lag5,-0.47660
+1,2023,Original com clima,chuva_4s_lag8,0.44369
+1,2023,Original com clima,chuva_4s_lag10,-0.09181
+1,2023,V1,casos_lag1,90.37107
+1,2023,V1,casos_lag2,39.62261
+1,2023,V1,casos_lag3,12.99484
+1,2023,V1,casos_lag4,5.14137
+1,2023,V1,sin52,-3.01592
+1,2023,V1,cos52,2.72067
+1,2023,V2,casos_lag1,67.74952
+1,2023,V2,casos_lag2,33.99171
+1,2023,V2,casos_lag3,8.95124
+1,2023,V2,casos_lag4,0.40053
+1,2023,V2,sin52,-2.38841
+1,2023,V2,cos52,1.75448
+1,2023,V2,chuva_4s_lag4,-1.37628
+1,2023,V2,chuva_8s,-1.20425
+1,2023,V2,sem_chuvosas_8s,1.90412
+1,2023,V2,sem_desde_inicio_chuvas,0.27469
+1,2023,V2,tempmed_4s,0.38415
+1,2023,V2,tempmed_lag4,-0.19003
+1,2023,V2,tempmin_4s,-0.87599
+1,2023,V2,umidmed_4s,-0.33083
+1,2023,V2,umidmed_lag4,-0.91494
+1,2023,V2,umidmin_4s,0.77568
+1,2023,V3,casos_lag1,87.29327
+1,2023,V3,casos_lag2,45.95241
+1,2023,V3,casos_lag3,18.87138
+1,2023,V3,casos_lag4,7.20460
+1,2023,V3,sin52,0.50059
+1,2023,V3,cos52,4.07058
+1,2023,V3,chuva_4s_lag4,2.16977
+1,2023,V3,chuva_8s,-0.93515
+1,2023,V3,sem_chuvosas_8s,2.19831
+1,2023,V3,sem_desde_inicio_chuvas,2.38942
+1,2023,V3,tempmed_4s,0.49273
+1,2023,V3,tempmed_lag4,0.15642
+1,2023,V3,tempmin_4s,5.36269
+1,2023,V3,umidmed_4s,1.12465
+1,2023,V3,umidmed_lag4,0.57850
+1,2023,V3,umidmin_4s,-1.66426
+4,2017,Original,casos_lag1,15.77420
+4,2017,Original,casos_lag2,7.99821
+4,2017,Original,casos_lag3,5.34944
+4,2017,Original,casos_lag4,1.13073
+4,2017,Original,casos_lag5,0.45845
+4,2017,Original,casos_lag6,0.51369
+4,2017,Original,casos_lag7,-0.53805
+4,2017,Original,casos_lag8,-0.37791
+4,2017,Original,sin52,-2.42098
+4,2017,Original,cos52,0.44765
+4,2017,Original com clima,casos_lag1,3.75286
+4,2017,Original com clima,casos_lag2,2.02854
+4,2017,Original com clima,casos_lag3,1.00987
+4,2017,Original com clima,casos_lag4,-0.05428
+4,2017,Original com clima,casos_lag5,-0.59974
+4,2017,Original com clima,casos_lag6,-0.25146
+4,2017,Original com clima,casos_lag7,-0.53204
+4,2017,Original com clima,casos_lag8,-0.76598
+4,2017,Original com clima,sin52,-0.72672
+4,2017,Original com clima,cos52,0.05999
+4,2017,Original com clima,tempmed_lag0,0.16215
+4,2017,Original com clima,tempmed_lag4,-0.09430
+4,2017,Original com clima,umidmed_lag2,-0.04740
+4,2017,Original com clima,umidmed_lag5,-3.00563
+4,2017,Original com clima,chuva_4s_lag8,-5.22762
+4,2017,Original com clima,chuva_4s_lag10,-1.68468
+4,2017,V1,casos_lag1,18.00616
+4,2017,V1,casos_lag2,6.13023
+4,2017,V1,casos_lag3,2.92306
+4,2017,V1,casos_lag4,-0.66219
+4,2017,V1,sin52,-2.28959
+4,2017,V1,cos52,-0.05100
+4,2017,V2,casos_lag1,9.54546
+4,2017,V2,casos_lag2,6.52479
+4,2017,V2,casos_lag3,3.47401
+4,2017,V2,casos_lag4,0.85250
+4,2017,V2,sin52,-0.58386
+4,2017,V2,cos52,1.62498
+4,2017,V2,chuva_4s_lag4,-2.30764
+4,2017,V2,chuva_8s,0.50028
+4,2017,V2,sem_chuvosas_8s,0.15741
+4,2017,V2,sem_desde_inicio_chuvas,-0.33787
+4,2017,V2,tempmed_4s,2.07918
+4,2017,V2,tempmed_lag4,-0.03840
+4,2017,V2,tempmin_4s,0.48203
+4,2017,V2,umidmed_4s,0.78526
+4,2017,V2,umidmed_lag4,-3.09633
+4,2017,V2,umidmin_4s,-0.64479
+4,2017,V3,casos_lag1,10.23708
+4,2017,V3,casos_lag2,6.05317
+4,2017,V3,casos_lag3,3.88876
+4,2017,V3,casos_lag4,1.29565
+4,2017,V3,sin52,-1.75138
+4,2017,V3,cos52,2.47446
+4,2017,V3,chuva_4s_lag4,-0.37991
+4,2017,V3,chuva_8s,1.54019
+4,2017,V3,sem_chuvosas_8s,-0.27176
+4,2017,V3,sem_desde_inicio_chuvas,0.07583
+4,2017,V3,tempmed_4s,0.06819
+4,2017,V3,tempmed_lag4,-0.54873
+4,2017,V3,tempmin_4s,0.58526
+4,2017,V3,umidmed_4s,0.06880
+4,2017,V3,umidmed_lag4,-0.22915
+4,2017,V3,umidmin_4s,-0.08444
+4,2018,Original,casos_lag1,9.38723
+4,2018,Original,casos_lag2,1.45344
+4,2018,Original,casos_lag3,-0.95121
+4,2018,Original,casos_lag4,-1.40766
+4,2018,Original,casos_lag5,-2.98193
+4,2018,Original,casos_lag6,-3.54877
+4,2018,Original,casos_lag7,-4.07256
+4,2018,Original,casos_lag8,-1.66411
+4,2018,Original,sin52,2.42371
+4,2018,Original,cos52,3.08571
+4,2018,Original com clima,casos_lag1,11.78121
+4,2018,Original com clima,casos_lag2,4.28670
+4,2018,Original com clima,casos_lag3,1.16784
+4,2018,Original com clima,casos_lag4,-0.60514
+4,2018,Original com clima,casos_lag5,-1.69994
+4,2018,Original com clima,casos_lag6,-2.97370
+4,2018,Original com clima,casos_lag7,-2.91244
+4,2018,Original com clima,casos_lag8,-2.57042
+4,2018,Original com clima,sin52,0.13304
+4,2018,Original com clima,cos52,3.79503
+4,2018,Original com clima,tempmed_lag0,0.41657
+4,2018,Original com clima,tempmed_lag4,0.10627
+4,2018,Original com clima,umidmed_lag2,0.57409
+4,2018,Original com clima,umidmed_lag5,1.85830
+4,2018,Original com clima,chuva_4s_lag8,-0.41909
+4,2018,Original com clima,chuva_4s_lag10,1.61256
+4,2018,V1,casos_lag1,26.53411
+4,2018,V1,casos_lag2,5.67606
+4,2018,V1,casos_lag3,0.43013
+4,2018,V1,casos_lag4,-0.97204
+4,2018,V1,sin52,2.96262
+4,2018,V1,cos52,13.90711
+4,2018,V2,casos_lag1,6.06652
+4,2018,V2,casos_lag2,-1.82751
+4,2018,V2,casos_lag3,-4.47243
+4,2018,V2,casos_lag4,-4.69596
+4,2018,V2,sin52,0.61085
+4,2018,V2,cos52,4.48522
+4,2018,V2,chuva_4s_lag4,0.20353
+4,2018,V2,chuva_8s,1.74429
+4,2018,V2,sem_chuvosas_8s,0.49379
+4,2018,V2,sem_desde_inicio_chuvas,-0.90963
+4,2018,V2,tempmed_4s,-0.23313
+4,2018,V2,tempmed_lag4,-1.15492
+4,2018,V2,tempmin_4s,-2.72392
+4,2018,V2,umidmed_4s,-1.41164
+4,2018,V2,umidmed_lag4,1.63860
+4,2018,V2,umidmin_4s,-0.11512
+4,2018,V3,casos_lag1,11.67473
+4,2018,V3,casos_lag2,2.90998
+4,2018,V3,casos_lag3,-1.46547
+4,2018,V3,casos_lag4,-2.92013
+4,2018,V3,sin52,-0.52918
+4,2018,V3,cos52,6.06406
+4,2018,V3,chuva_4s_lag4,1.50804
+4,2018,V3,chuva_8s,2.14031
+4,2018,V3,sem_chuvosas_8s,0.65109
+4,2018,V3,sem_desde_inicio_chuvas,-0.57321
+4,2018,V3,tempmed_4s,1.03374
+4,2018,V3,tempmed_lag4,-0.38229
+4,2018,V3,tempmin_4s,-0.33417
+4,2018,V3,umidmed_4s,0.48438
+4,2018,V3,umidmed_lag4,0.27542
+4,2018,V3,umidmin_4s,0.03955
+4,2019,Original,casos_lag1,-9.21533
+4,2019,Original,casos_lag2,-2.77910
+4,2019,Original,casos_lag3,-11.25868
+4,2019,Original,casos_lag4,-4.48772
+4,2019,Original,casos_lag5,1.97206
+4,2019,Original,casos_lag6,3.34571
+4,2019,Original,casos_lag7,3.64730
+4,2019,Original,casos_lag8,1.68989
+4,2019,Original,sin52,0.68950
+4,2019,Original,cos52,7.48038
+4,2019,Original com clima,casos_lag1,-5.55996
+4,2019,Original com clima,casos_lag2,-3.36941
+4,2019,Original com clima,casos_lag3,-5.56956
+4,2019,Original com clima,casos_lag4,-1.93981
+4,2019,Original com clima,casos_lag5,1.05067
+4,2019,Original com clima,casos_lag6,2.63888
+4,2019,Original com clima,casos_lag7,2.17850
+4,2019,Original com clima,casos_lag8,1.33171
+4,2019,Original com clima,sin52,-0.12158
+4,2019,Original com clima,cos52,4.11644
+4,2019,Original com clima,tempmed_lag0,-0.51738
+4,2019,Original com clima,tempmed_lag4,1.07692
+4,2019,Original com clima,umidmed_lag2,0.34311
+4,2019,Original com clima,umidmed_lag5,2.08863
+4,2019,Original com clima,chuva_4s_lag8,-3.59273
+4,2019,Original com clima,chuva_4s_lag10,-1.95354
+4,2019,V1,casos_lag1,-3.26383
+4,2019,V1,casos_lag2,-0.33481
+4,2019,V1,casos_lag3,-8.41532
+4,2019,V1,casos_lag4,-1.13698
+4,2019,V1,sin52,0.10986
+4,2019,V1,cos52,8.67652
+4,2019,V2,casos_lag1,-5.20760
+4,2019,V2,casos_lag2,-2.74782
+4,2019,V2,casos_lag3,-7.19687
+4,2019,V2,casos_lag4,-0.71484
+4,2019,V2,sin52,-1.60071
+4,2019,V2,cos52,7.50376
+4,2019,V2,chuva_4s_lag4,-0.52673
+4,2019,V2,chuva_8s,-3.19138
+4,2019,V2,sem_chuvosas_8s,-4.05996
+4,2019,V2,sem_desde_inicio_chuvas,0.60604
+4,2019,V2,tempmed_4s,-0.00385
+4,2019,V2,tempmed_lag4,1.01778
+4,2019,V2,tempmin_4s,-0.37461
+4,2019,V2,umidmed_4s,-1.12837
+4,2019,V2,umidmed_lag4,4.68255
+4,2019,V2,umidmin_4s,0.18885
+4,2019,V3,casos_lag1,-6.85442
+4,2019,V3,casos_lag2,-4.76450
+4,2019,V3,casos_lag3,-9.30386
+4,2019,V3,casos_lag4,-4.95206
+4,2019,V3,sin52,-1.14967
+4,2019,V3,cos52,0.88583
+4,2019,V3,chuva_4s_lag4,1.57200
+4,2019,V3,chuva_8s,3.93818
+4,2019,V3,sem_chuvosas_8s,-1.73014
+4,2019,V3,sem_desde_inicio_chuvas,-8.23907
+4,2019,V3,tempmed_4s,-1.07143
+4,2019,V3,tempmed_lag4,-0.00709
+4,2019,V3,tempmin_4s,0.31441
+4,2019,V3,umidmed_4s,-0.61427
+4,2019,V3,umidmed_lag4,0.19477
+4,2019,V3,umidmin_4s,0.76500
+4,2020,Original,casos_lag1,-10.73602
+4,2020,Original,casos_lag2,-12.07904
+4,2020,Original,casos_lag3,-4.52357
+4,2020,Original,casos_lag4,-2.59635
+4,2020,Original,casos_lag5,-2.00221
+4,2020,Original,casos_lag6,-1.89448
+4,2020,Original,casos_lag7,-2.08600
+4,2020,Original,casos_lag8,-2.28095
+4,2020,Original,sin52,2.22259
+4,2020,Original,cos52,8.36058
+4,2020,Original com clima,casos_lag1,-11.46259
+4,2020,Original com clima,casos_lag2,-11.34109
+4,2020,Original com clima,casos_lag3,-5.70848
+4,2020,Original com clima,casos_lag4,-2.87895
+4,2020,Original com clima,casos_lag5,-2.41170
+4,2020,Original com clima,casos_lag6,-1.77497
+4,2020,Original com clima,casos_lag7,-2.23015
+4,2020,Original com clima,casos_lag8,-1.84221
+4,2020,Original com clima,sin52,1.95775
+4,2020,Original com clima,cos52,3.10129
+4,2020,Original com clima,tempmed_lag0,-0.80891
+4,2020,Original com clima,tempmed_lag4,-0.35045
+4,2020,Original com clima,umidmed_lag2,-0.33109
+4,2020,Original com clima,umidmed_lag5,-0.28467
+4,2020,Original com clima,chuva_4s_lag8,-0.75738
+4,2020,Original com clima,chuva_4s_lag10,0.83442
+4,2020,V1,casos_lag1,-4.07157
+4,2020,V1,casos_lag2,-8.26560
+4,2020,V1,casos_lag3,-2.11369
+4,2020,V1,casos_lag4,-2.35443
+4,2020,V1,sin52,9.42903
+4,2020,V1,cos52,14.04319
+4,2020,V2,casos_lag1,-12.33516
+4,2020,V2,casos_lag2,-10.97065
+4,2020,V2,casos_lag3,-6.08331
+4,2020,V2,casos_lag4,-3.97381
+4,2020,V2,sin52,4.83963
+4,2020,V2,cos52,2.51255
+4,2020,V2,chuva_4s_lag4,0.94772
+4,2020,V2,chuva_8s,0.17145
+4,2020,V2,sem_chuvosas_8s,-1.22173
+4,2020,V2,sem_desde_inicio_chuvas,0.00526
+4,2020,V2,tempmed_4s,-0.21237
+4,2020,V2,tempmed_lag4,0.01224
+4,2020,V2,tempmin_4s,-1.00418
+4,2020,V2,umidmed_4s,-2.09864
+4,2020,V2,umidmed_lag4,0.69562
+4,2020,V2,umidmin_4s,0.63275
+4,2020,V3,casos_lag1,-8.06902
+4,2020,V3,casos_lag2,-11.54537
+4,2020,V3,casos_lag3,-5.80356
+4,2020,V3,casos_lag4,-4.74607
+4,2020,V3,sin52,3.62464
+4,2020,V3,cos52,4.53090
+4,2020,V3,chuva_4s_lag4,2.53504
+4,2020,V3,chuva_8s,3.08304
+4,2020,V3,sem_chuvosas_8s,-3.85245
+4,2020,V3,sem_desde_inicio_chuvas,-0.23403
+4,2020,V3,tempmed_4s,-0.23909
+4,2020,V3,tempmed_lag4,0.08838
+4,2020,V3,tempmin_4s,-0.69427
+4,2020,V3,umidmed_4s,-0.46508
+4,2020,V3,umidmed_lag4,-0.30966
+4,2020,V3,umidmin_4s,0.80200
+4,2021,Original,casos_lag1,11.59234
+4,2021,Original,casos_lag2,2.05735
+4,2021,Original,casos_lag3,-3.65102
+4,2021,Original,casos_lag4,-0.52446
+4,2021,Original,casos_lag5,3.61209
+4,2021,Original,casos_lag6,3.80910
+4,2021,Original,casos_lag7,4.93917
+4,2021,Original,casos_lag8,-0.86495
+4,2021,Original,sin52,12.97313
+4,2021,Original,cos52,23.63326
+4,2021,Original com clima,casos_lag1,5.30815
+4,2021,Original com clima,casos_lag2,2.32735
+4,2021,Original com clima,casos_lag3,-2.33848
+4,2021,Original com clima,casos_lag4,-1.17331
+4,2021,Original com clima,casos_lag5,0.77596
+4,2021,Original com clima,casos_lag6,1.29846
+4,2021,Original com clima,casos_lag7,3.63373
+4,2021,Original com clima,casos_lag8,0.32195
+4,2021,Original com clima,sin52,10.26742
+4,2021,Original com clima,cos52,16.57832
+4,2021,Original com clima,tempmed_lag0,0.62192
+4,2021,Original com clima,tempmed_lag4,-1.23374
+4,2021,Original com clima,umidmed_lag2,0.34683
+4,2021,Original com clima,umidmed_lag5,-3.08316
+4,2021,Original com clima,chuva_4s_lag8,0.14799
+4,2021,Original com clima,chuva_4s_lag10,0.01051
+4,2021,V1,casos_lag1,9.86269
+4,2021,V1,casos_lag2,4.28987
+4,2021,V1,casos_lag3,-1.15421
+4,2021,V1,casos_lag4,-0.26716
+4,2021,V1,sin52,10.79296
+4,2021,V1,cos52,35.65331
+4,2021,V2,casos_lag1,-0.18967
+4,2021,V2,casos_lag2,-2.25342
+4,2021,V2,casos_lag3,-3.74849
+4,2021,V2,casos_lag4,-1.66346
+4,2021,V2,sin52,3.45979
+4,2021,V2,cos52,4.71649
+4,2021,V2,chuva_4s_lag4,-0.96101
+4,2021,V2,chuva_8s,-1.51592
+4,2021,V2,sem_chuvosas_8s,-1.14729
+4,2021,V2,sem_desde_inicio_chuvas,-3.42573
+4,2021,V2,tempmed_4s,-0.77561
+4,2021,V2,tempmed_lag4,-1.91075
+4,2021,V2,tempmin_4s,-0.68454
+4,2021,V2,umidmed_4s,-3.33919
+4,2021,V2,umidmed_lag4,-4.07096
+4,2021,V2,umidmin_4s,-1.58787
+4,2021,V3,casos_lag1,5.81423
+4,2021,V3,casos_lag2,-0.28907
+4,2021,V3,casos_lag3,-4.69368
+4,2021,V3,casos_lag4,-0.26451
+4,2021,V3,sin52,6.70414
+4,2021,V3,cos52,16.47538
+4,2021,V3,chuva_4s_lag4,7.03345
+4,2021,V3,chuva_8s,-2.82470
+4,2021,V3,sem_chuvosas_8s,-0.56767
+4,2021,V3,sem_desde_inicio_chuvas,0.63496
+4,2021,V3,tempmed_4s,-0.93490
+4,2021,V3,tempmed_lag4,-0.33703
+4,2021,V3,tempmin_4s,-1.95802
+4,2021,V3,umidmed_4s,2.98508
+4,2021,V3,umidmed_lag4,-0.01468
+4,2021,V3,umidmin_4s,0.45391
+4,2022,Original,casos_lag1,24.90991
+4,2022,Original,casos_lag2,9.52070
+4,2022,Original,casos_lag3,1.69671
+4,2022,Original,casos_lag4,0.93420
+4,2022,Original,casos_lag5,-1.62183
+4,2022,Original,casos_lag6,-3.23023
+4,2022,Original,casos_lag7,-2.22639
+4,2022,Original,casos_lag8,-1.56635
+4,2022,Original,sin52,5.23262
+4,2022,Original,cos52,25.17401
+4,2022,Original com clima,casos_lag1,21.54620
+4,2022,Original com clima,casos_lag2,10.40046
+4,2022,Original com clima,casos_lag3,3.93491
+4,2022,Original com clima,casos_lag4,1.62433
+4,2022,Original com clima,casos_lag5,1.05550
+4,2022,Original com clima,casos_lag6,-1.48766
+4,2022,Original com clima,casos_lag7,-0.40254
+4,2022,Original com clima,casos_lag8,-0.36498
+4,2022,Original com clima,sin52,3.62239
+4,2022,Original com clima,cos52,16.82488
+4,2022,Original com clima,tempmed_lag0,0.63206
+4,2022,Original com clima,tempmed_lag4,0.59848
+4,2022,Original com clima,umidmed_lag2,-1.61639
+4,2022,Original com clima,umidmed_lag5,3.73782
+4,2022,Original com clima,chuva_4s_lag8,1.02946
+4,2022,Original com clima,chuva_4s_lag10,-3.68855
+4,2022,V1,casos_lag1,31.15398
+4,2022,V1,casos_lag2,8.66508
+4,2022,V1,casos_lag3,-0.80081
+4,2022,V1,casos_lag4,-0.18926
+4,2022,V1,sin52,7.16039
+4,2022,V1,cos52,32.45321
+4,2022,V2,casos_lag1,36.79706
+4,2022,V2,casos_lag2,17.63047
+4,2022,V2,casos_lag3,5.98139
+4,2022,V2,casos_lag4,5.83014
+4,2022,V2,sin52,2.05407
+4,2022,V2,cos52,17.35826
+4,2022,V2,chuva_4s_lag4,-2.32137
+4,2022,V2,chuva_8s,10.40625
+4,2022,V2,sem_chuvosas_8s,7.12234
+4,2022,V2,sem_desde_inicio_chuvas,4.91405
+4,2022,V2,tempmed_4s,3.62958
+4,2022,V2,tempmed_lag4,0.09433
+4,2022,V2,tempmin_4s,2.18824
+4,2022,V2,umidmed_4s,-0.45525
+4,2022,V2,umidmed_lag4,0.49478
+4,2022,V2,umidmin_4s,-2.32610
+4,2022,V3,casos_lag1,26.86644
+4,2022,V3,casos_lag2,13.49125
+4,2022,V3,casos_lag3,8.35539
+4,2022,V3,casos_lag4,5.05041
+4,2022,V3,sin52,3.67582
+4,2022,V3,cos52,16.62523
+4,2022,V3,chuva_4s_lag4,-2.31882
+4,2022,V3,chuva_8s,-1.41689
+4,2022,V3,sem_chuvosas_8s,1.24013
+4,2022,V3,sem_desde_inicio_chuvas,0.46069
+4,2022,V3,tempmed_4s,-0.38758
+4,2022,V3,tempmed_lag4,0.16582
+4,2022,V3,tempmin_4s,1.18914
+4,2022,V3,umidmed_4s,-1.20107
+4,2022,V3,umidmed_lag4,0.18615
+4,2022,V3,umidmin_4s,-1.64853
+4,2023,Original,casos_lag1,11.49453
+4,2023,Original,casos_lag2,4.41631
+4,2023,Original,casos_lag3,-2.27795
+4,2023,Original,casos_lag4,-1.72484
+4,2023,Original,casos_lag5,-0.20615
+4,2023,Original,casos_lag6,0.47639
+4,2023,Original,casos_lag7,1.33808
+4,2023,Original,casos_lag8,3.37338
+4,2023,Original,sin52,2.13075
+4,2023,Original,cos52,9.67540
+4,2023,Original com clima,casos_lag1,7.82373
+4,2023,Original com clima,casos_lag2,2.22347
+4,2023,Original com clima,casos_lag3,-2.31878
+4,2023,Original com clima,casos_lag4,-2.47337
+4,2023,Original com clima,casos_lag5,-2.02263
+4,2023,Original com clima,casos_lag6,-0.63046
+4,2023,Original com clima,casos_lag7,0.58115
+4,2023,Original com clima,casos_lag8,1.76313
+4,2023,Original com clima,sin52,-0.00665
+4,2023,Original com clima,cos52,7.43403
+4,2023,Original com clima,tempmed_lag0,-1.19250
+4,2023,Original com clima,tempmed_lag4,1.15423
+4,2023,Original com clima,umidmed_lag2,0.84972
+4,2023,Original com clima,umidmed_lag5,2.16954
+4,2023,Original com clima,chuva_4s_lag8,-0.39091
+4,2023,Original com clima,chuva_4s_lag10,-4.14985
+4,2023,V1,casos_lag1,17.25814
+4,2023,V1,casos_lag2,8.93348
+4,2023,V1,casos_lag3,0.89467
+4,2023,V1,casos_lag4,0.50186
+4,2023,V1,sin52,-2.61696
+4,2023,V1,cos52,10.67130
+4,2023,V2,casos_lag1,6.43972
+4,2023,V2,casos_lag2,1.62536
+4,2023,V2,casos_lag3,-5.00174
+4,2023,V2,casos_lag4,-3.30036
+4,2023,V2,sin52,-2.90883
+4,2023,V2,cos52,6.28427
+4,2023,V2,chuva_4s_lag4,-1.27409
+4,2023,V2,chuva_8s,0.68275
+4,2023,V2,sem_chuvosas_8s,0.21737
+4,2023,V2,sem_desde_inicio_chuvas,1.04377
+4,2023,V2,tempmed_4s,0.38119
+4,2023,V2,tempmed_lag4,0.32710
+4,2023,V2,tempmin_4s,-1.21415
+4,2023,V2,umidmed_4s,-1.00098
+4,2023,V2,umidmed_lag4,-0.49070
+4,2023,V2,umidmin_4s,-1.64389
+4,2023,V3,casos_lag1,15.71732
+4,2023,V3,casos_lag2,7.25357
+4,2023,V3,casos_lag3,-0.52258
+4,2023,V3,casos_lag4,-1.77344
+4,2023,V3,sin52,-0.69255
+4,2023,V3,cos52,7.73619
+4,2023,V3,chuva_4s_lag4,1.92062
+4,2023,V3,chuva_8s,1.67872
+4,2023,V3,sem_chuvosas_8s,0.30796
+4,2023,V3,sem_desde_inicio_chuvas,0.94133
+4,2023,V3,tempmed_4s,-0.13661
+4,2023,V3,tempmed_lag4,-0.08255
+4,2023,V3,tempmin_4s,2.88322
+4,2023,V3,umidmed_4s,1.20978
+4,2023,V3,umidmed_lag4,0.31857
+4,2023,V3,umidmin_4s,-0.61771

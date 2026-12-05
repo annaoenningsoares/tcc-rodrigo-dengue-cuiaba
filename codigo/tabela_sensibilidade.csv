@@ -1,0 +1,145 @@
+versao,h,recorte,modelo,n,RMSE,MAE
+A,1,teste,Persistência,134,21.3875,13.8433
+A,1,2024,Persistência,52,26.0628,17.6538
+A,1,2025,Persistência,53,19.3020,10.9434
+A,1,2026,Persistência,29,14.6535,12.3103
+A,1,teste,Sazonal-ingênuo,134,74.1784,53.1269
+A,1,2024,Sazonal-ingênuo,52,42.4862,31.5769
+A,1,2025,Sazonal-ingênuo,53,87.6041,63.0377
+A,1,2026,Sazonal-ingênuo,29,90.3472,73.6552
+A,1,teste,Climatologia,134,53.0544,33.0229
+A,1,2024,Climatologia,52,53.1940,36.7631
+A,1,2025,Climatologia,53,60.3119,30.7519
+A,1,2026,Climatologia,29,35.8400,30.4669
+A,1,teste,SIR sazonal,134,62.8960,40.0500
+A,1,2024,SIR sazonal,52,66.2501,47.7952
+A,1,2025,SIR sazonal,53,65.3699,29.2556
+A,1,2026,SIR sazonal,29,50.9831,45.8895
+A,1,teste,Floresta atual,134,29.1048,15.7578
+A,1,2024,Floresta atual,52,25.4162,16.9408
+A,1,2025,Floresta atual,53,36.9451,16.2550
+A,1,2026,Floresta atual,29,16.1638,12.7279
+A,1,teste,Atual com clima,134,31.5338,16.7715
+A,1,2024,Atual com clima,52,27.2386,18.1473
+A,1,2025,Atual com clima,53,40.6158,17.7259
+A,1,2026,Atual com clima,29,15.7946,12.5605
+A,1,teste,V1,134,27.1483,14.6183
+A,1,2024,V1,52,24.2153,15.9761
+A,1,2025,V1,53,34.1072,14.8080
+A,1,2026,V1,29,15.1031,11.8368
+A,1,teste,V1 com clima,134,29.7665,15.6475
+A,1,2024,V1 com clima,52,26.2725,16.6913
+A,1,2025,V1 com clima,53,37.9064,16.3944
+A,1,2026,V1 com clima,29,15.1794,12.4106
+A,1,teste,V1 + persistência,134,21.9666,13.2759
+A,1,2024,V1 + persistência,52,24.0989,16.0975
+A,1,2025,V1 + persistência,53,23.2678,11.3602
+A,1,2026,V1 + persistência,29,14.1005,11.7178
+A,4,teste,Persistência,131,50.6572,30.8244
+A,4,2024,Persistência,52,63.2443,40.5385
+A,4,2025,Persistência,53,43.9760,22.6038
+A,4,2026,Persistência,26,31.4263,28.1538
+A,4,teste,Sazonal-ingênuo,131,74.9017,53.7176
+A,4,2024,Sazonal-ingênuo,52,63.7649,41.4231
+A,4,2025,Sazonal-ingênuo,53,89.1012,63.6981
+A,4,2026,Sazonal-ingênuo,26,62.8634,57.9615
+A,4,teste,Climatologia,131,53.6287,33.5155
+A,4,2024,Climatologia,52,73.4437,48.1861
+A,4,2025,Climatologia,53,33.3824,19.0910
+A,4,2026,Climatologia,26,37.8318,33.5783
+A,4,teste,SIR sazonal,131,63.4790,40.3490
+A,4,2024,SIR sazonal,52,85.4023,59.1901
+A,4,2025,SIR sazonal,53,37.3268,17.3278
+A,4,2026,SIR sazonal,26,53.6249,49.5945
+A,4,teste,Floresta atual,131,44.3746,26.5714
+A,4,2024,Floresta atual,52,59.2868,35.6111
+A,4,2025,Floresta atual,53,31.3335,18.3091
+A,4,2026,Floresta atual,26,29.8339,25.3345
+A,4,teste,Atual com clima,131,44.4340,26.3888
+A,4,2024,Atual com clima,52,60.5874,37.1207
+A,4,2025,Atual com clima,53,30.9577,18.0807
+A,4,2026,Atual com clima,26,25.5450,21.8607
+A,4,teste,V1,131,41.7023,24.8750
+A,4,2024,V1,52,55.9604,33.7187
+A,4,2025,V1,53,29.1640,17.0118
+A,4,2026,V1,26,27.6648,23.2160
+A,4,teste,V1 com clima,131,43.4286,25.4487
+A,4,2024,V1 com clima,52,59.7929,36.4752
+A,4,2025,V1 com clima,53,29.5682,17.4613
+A,4,2026,V1 com clima,26,23.8791,19.6776
+A,4,teste,V1 + persistência,131,43.6176,26.1266
+A,4,2024,V1 + persistência,52,58.1727,36.0173
+A,4,2025,V1 + persistência,53,32.1714,18.4544
+A,4,2026,V1 + persistência,26,26.6032,21.9846
+B,1,teste,Persistência,134,21.3360,13.6716
+B,1,2024,Persistência,52,26.0628,17.6538
+B,1,2025,Persistência,53,19.3020,10.9434
+B,1,2026,Persistência,29,14.3022,11.5172
+B,1,teste,Sazonal-ingênuo,134,74.6231,53.9627
+B,1,2024,Sazonal-ingênuo,52,42.4862,31.5769
+B,1,2025,Sazonal-ingênuo,53,87.6041,63.0377
+B,1,2026,Sazonal-ingênuo,29,92.0236,77.5172
+B,1,teste,Climatologia,134,53.5202,33.8063
+B,1,2024,Climatologia,52,53.1940,36.7631
+B,1,2025,Climatologia,53,60.3119,30.7519
+B,1,2026,Climatologia,29,38.9090,34.0869
+B,1,teste,SIR sazonal,134,63.3771,40.8858
+B,1,2024,SIR sazonal,52,66.2501,47.7952
+B,1,2025,SIR sazonal,53,65.3699,29.2556
+B,1,2026,SIR sazonal,29,53.6653,49.7516
+B,1,teste,Floresta atual,134,29.1534,15.8849
+B,1,2024,Floresta atual,52,25.4162,16.9408
+B,1,2025,Floresta atual,53,36.9451,16.2550
+B,1,2026,Floresta atual,29,16.5632,13.3153
+B,1,teste,Atual com clima,134,31.5424,16.8213
+B,1,2024,Atual com clima,52,27.2386,18.1473
+B,1,2025,Atual com clima,53,40.6158,17.7259
+B,1,2026,Atual com clima,29,15.8747,12.7906
+B,1,teste,V1,134,27.1972,14.7487
+B,1,2024,V1,52,24.2153,15.9761
+B,1,2025,V1,53,34.1072,14.8080
+B,1,2026,V1,29,15.5046,12.4391
+B,1,teste,V1 com clima,134,29.8006,15.7504
+B,1,2024,V1 com clima,52,26.2725,16.6913
+B,1,2025,V1 com clima,53,37.9064,16.3944
+B,1,2026,V1 com clima,29,15.4856,12.8862
+B,1,teste,V1 + persistência,134,21.9533,13.1601
+B,1,2024,V1 + persistência,52,24.0989,16.0975
+B,1,2025,V1 + persistência,53,23.2678,11.3602
+B,1,2026,V1 + persistência,29,14.0044,11.1827
+B,4,teste,Persistência,131,50.5265,30.5878
+B,4,2024,Persistência,52,63.2443,40.5385
+B,4,2025,Persistência,53,43.9760,22.6038
+B,4,2026,Persistência,26,30.3473,26.9615
+B,4,teste,Sazonal-ingênuo,131,75.3522,54.5725
+B,4,2024,Sazonal-ingênuo,52,63.7649,41.4231
+B,4,2025,Sazonal-ingênuo,53,89.1012,63.6981
+B,4,2026,Sazonal-ingênuo,26,65.5195,62.2692
+B,4,teste,Climatologia,131,54.1001,34.3169
+B,4,2024,Climatologia,52,73.4437,48.1861
+B,4,2025,Climatologia,53,33.3824,19.0910
+B,4,2026,Climatologia,26,41.0745,37.6159
+B,4,teste,SIR sazonal,131,63.9666,41.2039
+B,4,2024,SIR sazonal,52,85.4023,59.1901
+B,4,2025,SIR sazonal,53,37.3268,17.3278
+B,4,2026,SIR sazonal,26,56.4686,53.9022
+B,4,teste,Floresta atual,131,44.5116,26.8663
+B,4,2024,Floresta atual,52,59.2868,35.6111
+B,4,2025,Floresta atual,53,31.3335,18.3091
+B,4,2026,Floresta atual,26,30.8451,26.8202
+B,4,teste,Atual com clima,131,44.4756,26.4664
+B,4,2024,Atual com clima,52,60.5874,37.1207
+B,4,2025,Atual com clima,53,30.9577,18.0807
+B,4,2026,Atual com clima,26,25.9071,22.2518
+B,4,teste,V1,131,41.8155,25.0893
+B,4,2024,V1,52,55.9604,33.7187
+B,4,2025,V1,53,29.1640,17.0118
+B,4,2026,V1,26,28.5129,24.2959
+B,4,teste,V1 com clima,131,43.4888,25.5512
+B,4,2024,V1 com clima,52,59.7929,36.4752
+B,4,2025,V1 com clima,53,29.5682,17.4613
+B,4,2026,V1 com clima,26,24.4242,20.1941
+B,4,teste,V1 + persistência,131,43.5852,26.1305
+B,4,2024,V1 + persistência,52,58.1727,36.0173
+B,4,2025,V1 + persistência,53,32.1714,18.4544
+B,4,2026,V1 + persistência,26,26.3343,22.0041
