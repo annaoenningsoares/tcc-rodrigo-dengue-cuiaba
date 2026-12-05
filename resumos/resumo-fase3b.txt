@@ -1,0 +1,119 @@
+FASE 3b — PRECIPITAÇÃO (INMET, estação A901)
+
+Semanas: 661 | 2013-12-29 a 2026-08-23
+
+QUALIDADE DA SÉRIE DE CHUVA
+  semanas sem acumulado confiável: 71 (10.7%)
+  mediana 8.6 mm/semana, média 20.0, máximo 212.0
+  faltantes dentro do período de pico (SE 1 a 22): 38 de 286 (13.3%)
+  blocos sem medição:
+    2014-03-30 a 2014-04-20  (4 semanas)
+    2014-05-11 a 2014-05-25  (3 semanas)
+    2015-02-08 a 2015-03-08  (5 semanas)
+    2016-02-07 a 2016-02-28  (4 semanas)
+    2016-04-17 a 2016-05-01  (3 semanas)
+    2017-09-24 a 2017-10-08  (3 semanas)
+    2017-12-10 a 2017-12-31  (4 semanas)
+    2018-02-25 a 2018-03-04  (2 semanas)
+    2019-05-05 a 2019-09-08  (19 semanas)
+    2019-09-22 a 2019-09-22  (1 semanas)
+    2021-12-19 a 2021-12-19  (1 semanas)
+    2022-02-20 a 2022-04-10  (8 semanas)
+    2023-01-22 a 2023-01-22  (1 semanas)
+    2023-12-17 a 2023-12-31  (3 semanas)
+    2024-12-08 a 2024-12-08  (1 semanas)
+    2025-01-05 a 2025-01-05  (1 semanas)
+    2025-08-31 a 2025-10-12  (7 semanas)
+    2026-02-22 a 2026-02-22  (1 semanas)
+
+  chuva média por mês (mm/semana):
+    1:37.6  2:39.8  3:31.9  4:23.8  5:4.8  6:2.0  7:1.5  8:2.8  9:6.8  10:21.6  11:39.4  12:29.7
+
+CORRELAÇÃO CRUZADA — SÉRIES BRUTAS (log casos)
+
+  def        tempmed       umidmed  chuva_semana      chuva_4s      chuva_8s
+    0         -0.117         0.346         0.104         0.181         0.233
+    1         -0.101         0.379         0.141         0.210         0.254
+    2         -0.073         0.401         0.171         0.233         0.270
+    3         -0.052         0.408         0.187         0.245         0.284
+    4         -0.025         0.412         0.199         0.253         0.292
+    5         -0.005         0.422         0.213         0.253         0.297
+    6          0.020         0.414         0.200         0.258         0.299
+    7          0.038         0.405         0.212         0.270         0.310
+    8          0.051         0.403         0.198         0.273         0.312
+    9          0.056         0.384         0.223         0.282         0.315
+   10          0.081         0.366         0.224         0.280         0.311
+   11          0.102         0.347         0.219         0.286         0.309
+   12          0.122         0.316         0.218         0.281         0.295
+   13          0.161         0.266         0.210         0.275         0.279
+
+CORRELAÇÃO CRUZADA — ANOMALIAS  <<< base da recomendação
+
+  def        tempmed       umidmed  chuva_semana      chuva_4s      chuva_8s
+    0         -0.008         0.031         0.059         0.098         0.072
+    1         -0.023         0.052         0.076         0.092         0.042
+    2         -0.013         0.065         0.075         0.074         0.011
+    3         -0.013         0.051         0.069         0.041        -0.022
+    4          0.005         0.037         0.052         0.001        -0.060
+    5          0.005         0.049         0.034        -0.050        -0.094
+    6          0.015         0.033        -0.022        -0.083        -0.116
+    7          0.007         0.029        -0.025        -0.097        -0.118
+    8         -0.005         0.044        -0.082        -0.117        -0.122
+    9         -0.028         0.035        -0.059        -0.111        -0.110
+   10         -0.014         0.031        -0.066        -0.120        -0.099
+   11         -0.020         0.043        -0.076        -0.104        -0.077
+   12         -0.028         0.040        -0.079        -0.092        -0.057
+   13         -0.012         0.014        -0.074        -0.073        -0.035
+
+faixa de referência ±1,96/sqrt(n), n = 547: ±0.084
+(otimista: as séries são autocorrelacionadas, o n efetivo é menor)
+
+PICO DE |r| POR VARIÁVEL
+
+  tempmed        bruta     defasagem 13  r = +0.161   <-- fora da faixa ingênua
+  tempmed        anomalia  defasagem 12  r = -0.028   (dentro da faixa ingênua)
+  umidmed        bruta     defasagem  5  r = +0.422   <-- fora da faixa ingênua
+  umidmed        anomalia  defasagem  2  r = +0.065   (dentro da faixa ingênua)
+  chuva_semana   bruta     defasagem 10  r = +0.224   <-- fora da faixa ingênua
+  chuva_semana   anomalia  defasagem  8  r = -0.082   (dentro da faixa ingênua)
+  chuva_4s       bruta     defasagem 11  r = +0.286   <-- fora da faixa ingênua
+  chuva_4s       anomalia  defasagem 10  r = -0.120   <-- fora da faixa ingênua
+  chuva_8s       bruta     defasagem  9  r = +0.315   <-- fora da faixa ingênua
+  chuva_8s       anomalia  defasagem  8  r = -0.122   <-- fora da faixa ingênua
+
+==================================================================
+TESTE CORRIGIDO — o que realmente decide
+==================================================================
+
+Foram calculadas 70 correlações (5 variáveis x 14 defasagens).
+Só por acaso, espera-se que 3.5 delas ultrapassem a faixa ingênua de 95%.
+
+Além disso, a faixa ingênua supõe observações independentes, o que é falso:
+as séries são autocorrelacionadas, e os acumulados móveis o são por construção.
+A correção de Bartlett para o n efetivo:
+
+  variável        def        r      n   n_eff  faixa_eff  veredito
+  tempmed          12   -0.028    628    62.6      0.248  indistinguível de zero
+  umidmed           2   +0.065    638    55.2      0.264  indistinguível de zero
+  chuva_semana      8   -0.082    582   172.8      0.149  indistinguível de zero
+  chuva_4s         10   -0.120    570    73.7      0.228  indistinguível de zero
+  chuva_8s          8   -0.122    552    51.5      0.273  indistinguível de zero
+
+CONCLUSÃO DA FASE 3b
+
+Nenhuma das cinco variáveis climáticas testadas — temperatura média,
+umidade média, chuva semanal, chuva acumulada em 4 semanas e em 8 —
+carrega sinal detectável sobre as anomalias de casos, em nenhuma
+defasagem de 0 a 13 semanas.
+
+Os dois valores de chuva acumulada que ultrapassam a faixa ingênua
+(r em torno de -0,12) não sobrevivem à correção do n efetivo, explicam
+cerca de 1,5% da variância, e são em número menor do que o acaso
+preveria para a quantidade de testes realizados. O sinal é negativo,
+ainda por cima, o que contraria a expectativa mecanicista.
+
+ATRIBUTOS RECOMENDADOS PARA A FASE 5:
+  1. defasagens dos próprios casos (1 a 4, testar ate 8)
+  2. harmônicos sin/cos da semana do ano
+  3. nenhuma covariável climática como obrigatória; manter o teste
+     COM e SEM clima como resultado a ser reportado

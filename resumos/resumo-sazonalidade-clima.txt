@@ -1,0 +1,24 @@
+SAZONALIDADE × CLIMA (2×2) — 7 dobras. Teste não usado.
+
+Conferência: V1 com clima × script 38, maior diferença 0.000 -> OK
+(informativo) V1 nestas linhas × tabela_escalas: maior diferença 0.624  [acima de 0,10: relatar]
+
+COMPARAÇÕES (7 dobras)
+  h=1 Clima, sem seno/cosseno      (Casos + clima × Casos): vence 2/7, ganho mediano -2.7%, p=0.297
+  h=4 Clima, sem seno/cosseno      (Casos + clima × Casos): vence 3/7, ganho mediano -0.0%, p=0.812
+  h=1 Clima, com seno/cosseno      (V1 com clima × V1): vence 1/7, ganho mediano -3.7%, p=0.109
+  h=4 Clima, com seno/cosseno      (V1 com clima × V1): vence 2/7, ganho mediano -2.2%, p=0.109
+  h=1 Seno/cosseno, sem clima      (V1 × Casos): vence 4/7, ganho mediano +0.9%, p=0.578
+  h=4 Seno/cosseno, sem clima      (V1 × Casos): vence 4/7, ganho mediano +5.4%, p=0.219
+  h=1 Seno/cosseno, com clima      (V1 com clima × Casos + clima): vence 3/7, ganho mediano -2.5%, p=0.938
+  h=4 Seno/cosseno, com clima      (V1 com clima × Casos + clima): vence 6/7, ganho mediano +4.2%, p=0.047
+
+QUADRO 2×2 — RMSE mediano nas 7 dobras (h=1 / h=4)
+  com seno/cosseno: sem clima 11.07 / 17.50   com clima 11.27 / 18.92
+  sem seno/cosseno: sem clima 11.53 / 18.50   com clima 11.65 / 19.81
+
+IMPORTÂNCIA POR GRUPO (aumento do RMSE %, mediana [mín; máx] nas 7 dobras; 1º = dobras em que o grupo foi o mais importante)
+  h=1 Casos          Casos recentes +133.2% [+65.4; +226.8] (1º em 7)
+  h=4 Casos          Casos recentes +46.7% [+23.9; +84.9] (1º em 7)
+  h=1 Casos + clima  Casos recentes +116.6% [+51.8; +214.5] (1º em 7) | Clima +3.4% [-4.7; +9.2] (1º em 0)
+  h=4 Casos + clima  Casos recentes +50.5% [+12.0; +63.2] (1º em 7) | Clima +4.6% [-8.9; +15.8] (1º em 0)

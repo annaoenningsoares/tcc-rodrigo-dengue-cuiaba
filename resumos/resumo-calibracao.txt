@@ -1,0 +1,19 @@
+CALIBRAÇÃO ANINHADA — V1, dobras externas 2019–2023. Teste não usado.
+
+  h=1 Floresta calibrada       contra floresta sem calibração : vence 4/5, ganho mediano +2.1%
+  h=1 XGBoost calibrado        contra XGBoost sem calibração  : vence 4/5, ganho mediano +5.4%
+  h=1 XGBoost calibrado        contra floresta calibrada      : vence 2/5, ganho mediano -1.2%
+  h=1 XGBoost calibrado        contra floresta sem calibração : vence 2/5, ganho mediano -2.2%
+  h=1 Floresta calibrada       contra persistência            : vence 5/5, ganho mediano +7.5%
+  h=1 XGBoost calibrado        contra persistência            : vence 3/5, ganho mediano +4.7%
+  h=1 Floresta sem calibração  contra persistência            : vence 4/5, ganho mediano +6.7%
+  h=1 configuração atual escolhida pela busca: Floresta 0/5, XGBoost 0/5
+
+  h=4 Floresta calibrada       contra floresta sem calibração : vence 3/5, ganho mediano +1.4%
+  h=4 XGBoost calibrado        contra XGBoost sem calibração  : vence 5/5, ganho mediano +17.6%
+  h=4 XGBoost calibrado        contra floresta calibrada      : vence 3/5, ganho mediano +4.1%
+  h=4 XGBoost calibrado        contra floresta sem calibração : vence 2/5, ganho mediano -0.3%
+  h=4 Floresta calibrada       contra persistência            : vence 3/5, ganho mediano +12.8%
+  h=4 XGBoost calibrado        contra persistência            : vence 4/5, ganho mediano +19.5%
+  h=4 Floresta sem calibração  contra persistência            : vence 4/5, ganho mediano +17.5%
+  h=4 configuração atual escolhida pela busca: Floresta 0/5, XGBoost 0/5

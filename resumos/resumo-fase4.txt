@@ -1,0 +1,56 @@
+FASE 4 — SIR SAZONAL
+
+Treino: 2013-12-29 a 2023-12-24  (522 semanas)
+N (população média do treino): 624.978
+gamma fixo = 0.2500/semana  (1/gamma = 4 semanas)
+mu fixo    = 2.502e-04/semana  (1/mu = 76.6 anos)
+
+CONVERGÊNCIA — seis pontos de partida
+partida                                 SQR  beta0   beta1    phi     S0      I0
+B (phi=13, beta alto)                314.76  0.343  0.335    5.44  0.7188  2.72e-04
+C (phi=13, S0 grande)                314.76  0.343  0.335    5.44  0.7189  2.72e-04
+E (phi=26, oposto)                   664.28  1.015  0.627    5.52  0.2717  6.55e-05
+A (phi=13, base da fase 3a)          667.89  0.965  0.621    6.27  0.2844  7.80e-05
+F (sazonalidade fraca)               671.10  0.801  0.687    5.47  0.3380  2.02e-04
+D (phi=0)                            677.68  1.046  0.544    5.14  0.2650  7.06e-05
+
+Melhor ajuste: partida B (phi=13, beta alto)
+  beta0 = 0.3428   beta1 = 0.3355   phi = 5.44 semanas
+  S0 = 0.7188 da população   I0 = 2.721e-04
+  R0 = beta0/(gamma+mu) = 1.370
+  amplitude de SQR entre as partidas: 362.92
+
+TOTAL POR TEMPORADA — observado x modelo
+         obs     mod  razao
+ano                        
+2014  1759.0  3445.0   1.96
+2015  4589.0  2672.0   0.58
+2016  2257.0  2086.0   0.92
+2017  3807.0  1640.0   0.43
+2018  1735.0  1314.0   0.76
+2019   552.0  1084.0   1.96
+2020  1096.0   938.0   0.86
+2021   856.0   818.0   0.96
+2022  1067.0   756.0   0.71
+2023  1559.0   728.0   0.47
+
+razão modelo/observado: mínimo 0.43, máximo 1.96
+
+REFERÊNCIA
+  SQR do SIR ajustado           :    314.76
+  SQR da climatologia aritmética:    516.21
+  SQR da climatologia ótima (log):    410.82
+  ganho do SIR sobre a ótima    :     23.4%
+  (a climatologia é o modelo trivial 'repita a média daquela semana do ano'; o SIR precisa ao menos empatar com ela)
+
+SENSIBILIDADE A 1/gamma
+ 1/gamma   beta0   beta1     phi      R0        SQR
+       2   0.643   0.184    3.68   1.286     307.62
+       3   0.442   0.265    4.59   1.326     312.18
+       4   0.343   0.335    5.44   1.370     314.76
+       5   0.283   0.393    6.21   1.414     316.90
+
+TRAJETÓRIA DOS SUSCETÍVEIS
+  S inicial: 71.88% de N
+  S final  : 73.05% de N
+  variação : +1.17 pontos percentuais

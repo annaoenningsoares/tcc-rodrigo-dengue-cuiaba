@@ -1,0 +1,58 @@
+FASE 7 — AVALIAÇÃO FINAL NO CONJUNTO DE TESTE
+
+Descartadas as 4 últimas semanas da série (atraso de notificação).
+Treino: 522 semanas (2014–2023)
+Teste : 135 semanas (2024–2026), de 2023-12-31 a 2026-07-26
+
+Configuração da floresta: 500 árvores, min_samples_leaf=2, max_features='sqrt'.
+A mesma desde a fase 5. Nenhum hiperparâmetro foi calibrado em nenhum conjunto.
+
+========================================================================
+SIR AJUSTADO EM 2014–2023
+========================================================================
+
+  B (beta alto)          SQR    314.76   R0  1.370   S0 0.7188
+  G (ótimo da fase 4)    SQR    314.76   R0  1.370   S0 0.7188
+  H (ótimo da fase 6)    SQR    314.76   R0  1.370   S0 0.7189
+  C (S0 grande)          SQR    314.76   R0  1.370   S0 0.7189
+  E (phi=26)             SQR    664.28   R0  4.057   S0 0.2717
+  A (phi=13)             SQR    667.89   R0  3.858   S0 0.2844
+  F (saz. fraca)         SQR    671.10   R0  3.199   S0 0.3380
+  D (phi=0)              SQR    677.68   R0  4.180   S0 0.2650
+
+  melhor: B (beta alto) (SQR 314.76)
+  beta0 = 0.3428   beta1 = 0.3355   phi = 5.44
+  S0/N = 0.7188   I0/N = 2.72e-04
+  R0 = 1.370
+
+  projeção no teste: pico 30.2 contra 268.0 observado
+
+========================================================================
+RESULTADO NO TESTE
+========================================================================
+
+  h = 1 semana(s)
+
+    modelo                                 MAE      RMSE  RMSE/sazonal
+    Persistência                         13.84     21.39         0.288
+    Sazonal-ingênuo                      53.13     74.18         1.000
+    SIR sazonal                          40.05     62.90         0.848
+    Floresta                             15.75     29.10         0.392  ±0.12
+    Híbrido H1 (SIR + resíduo)           20.57     35.44         0.478  ±0.12
+    Híbrido H4 (SIR como atributo)       17.01     32.82         0.442  ±0.38
+
+    vencedor: Persistência (RMSE 21.39, razão 0.288)
+    superam o sazonal-ingênuo: Persistência, SIR sazonal, Floresta, Híbrido H1 (SIR + resíduo), Híbrido H4 (SIR como atributo)
+
+  h = 4 semana(s)
+
+    modelo                                 MAE      RMSE  RMSE/sazonal
+    Persistência                         30.82     50.66         0.676
+    Sazonal-ingênuo                      53.72     74.90         1.000
+    SIR sazonal                          40.35     63.48         0.847
+    Floresta                             26.57     44.37         0.592  ±0.12
+    Híbrido H1 (SIR + resíduo)           26.89     45.38         0.606  ±0.14
+    Híbrido H4 (SIR como atributo)       26.85     46.14         0.616  ±0.06
+
+    vencedor: Floresta (RMSE 44.37, razão 0.592)
+    superam o sazonal-ingênuo: Persistência, SIR sazonal, Floresta, Híbrido H1 (SIR + resíduo), Híbrido H4 (SIR como atributo)

@@ -1,0 +1,31 @@
+COMBINAÇÃO 0,5·floresta + 0,5·persistência — 7 dobras. Teste não usado.
+Conferência (floresta sozinha × script 30): maior diferença 0.000 -> OK
+
+  Floresta atual  h=1: combinação contra persistência     vence 5/7, ganho RMSE mediano +3.9%, Wilcoxon p=0.688, ganho MAE mediano +2.4%
+  Floresta atual  h=4: combinação contra persistência     vence 5/7, ganho RMSE mediano +9.0%, Wilcoxon p=0.297, ganho MAE mediano +5.4%
+  Floresta atual  h=1: combinação contra floresta sozinha vence 6/7, ganho RMSE mediano +4.1%, Wilcoxon p=0.031, ganho MAE mediano +4.3%
+  Floresta atual  h=4: combinação contra floresta sozinha vence 4/7, ganho RMSE mediano +3.3%, Wilcoxon p=0.375, ganho MAE mediano +0.9%
+  V1              h=1: combinação contra persistência     vence 5/7, ganho RMSE mediano +5.9%, Wilcoxon p=0.156, ganho MAE mediano +8.4%
+  V1              h=4: combinação contra persistência     vence 6/7, ganho RMSE mediano +7.3%, Wilcoxon p=0.031, ganho MAE mediano +8.0%
+  V1              h=1: combinação contra floresta sozinha vence 4/7, ganho RMSE mediano +3.1%, Wilcoxon p=0.219, ganho MAE mediano +1.3%
+  V1              h=4: combinação contra floresta sozinha vence 3/7, ganho RMSE mediano -1.6%, Wilcoxon p=0.688, ganho MAE mediano -3.0%
+
+SENSIBILIDADE AO PESO (não decide nada): vitórias contra a persistência
+  Floresta atual  peso 0.50 h=1: vence persistência 5/7, vence floresta 6/7, ganho mediano sobre a persistência +3.9%
+  Floresta atual  peso 0.50 h=4: vence persistência 5/7, vence floresta 4/7, ganho mediano sobre a persistência +9.0%
+  Floresta atual  peso 0.25 h=1: vence persistência 6/7, vence floresta 6/7, ganho mediano sobre a persistência +3.1%
+  Floresta atual  peso 0.25 h=4: vence persistência 5/7, vence floresta 4/7, ganho mediano sobre a persistência +5.2%
+  Floresta atual  peso 0.75 h=1: vence persistência 5/7, vence floresta 6/7, ganho mediano sobre a persistência +2.9%
+  Floresta atual  peso 0.75 h=4: vence persistência 4/7, vence floresta 5/7, ganho mediano sobre a persistência +3.1%
+  V1              peso 0.50 h=1: vence persistência 5/7, vence floresta 4/7, ganho mediano sobre a persistência +5.9%
+  V1              peso 0.50 h=4: vence persistência 6/7, vence floresta 3/7, ganho mediano sobre a persistência +7.3%
+  V1              peso 0.25 h=1: vence persistência 6/7, vence floresta 4/7, ganho mediano sobre a persistência +3.5%
+  V1              peso 0.25 h=4: vence persistência 7/7, vence floresta 3/7, ganho mediano sobre a persistência +6.6%
+  V1              peso 0.75 h=1: vence persistência 5/7, vence floresta 7/7, ganho mediano sobre a persistência +7.0%
+  V1              peso 0.75 h=4: vence persistência 6/7, vence floresta 4/7, ganho mediano sobre a persistência +8.3%
+
+ROBUSTEZ: maior excesso, nas 7 dobras, sobre o melhor entre persistência e floresta
+  Floresta atual  h=1: persistência 10.7%  floresta 46.5%  combinação 11.7%
+  Floresta atual  h=4: persistência 29.4%  floresta 55.8%  combinação 11.3%
+  V1              h=1: persistência 11.0%  floresta 39.5%  combinação 4.5%
+  V1              h=4: persistência 32.2%  floresta 18.5%  combinação 6.7%

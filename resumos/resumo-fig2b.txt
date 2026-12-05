@@ -1,0 +1,29 @@
+DIGITALIZAÇÃO DA FIGURA 2B — Siraj et al. (2017)
+
+calibração: 48.50 px/°C, 10.40 px/dia (400 dpi)
+resolução vertical: 1 px = 0.096 dia; linha com 7-9 px de espessura
+
+Pontos lidos na linha MÉDIA (contínua grossa):
+   25.0 °C :  28.65 dias
+   26.0 °C :  26.44 dias
+   26.1 °C :  26.25 dias
+   27.0 °C :  24.71 dias
+   28.0 °C :  23.27 dias
+   30.0 °C :  21.06 dias
+   32.0 °C :  19.04 dias
+   35.0 °C :  14.81 dias
+
+Extremos citados no texto : 30 dias a 25 °C, 15 dias a 35 °C
+Extremos lidos na figura  : 28.65 e 14.81 dias (razão 1.94)
+
+EM 26,1 °C (mediana de Cuiabá):
+  figura              :  26.25 dias = 3.75 semanas
+  interpolação linear :  28.35 dias = 4.05 semanas
+  viés da interpolação: +2.10 dias (+8.0%) — SUPERESTIMA
+
+Inclinação local (dias por °C), confirmando a não linearidade declarada:
+   25.0 °C : -2.45
+   27.0 °C : -1.59
+   30.0 °C : -1.01
+   33.0 °C : -1.35
+   35.0 °C : -2.07

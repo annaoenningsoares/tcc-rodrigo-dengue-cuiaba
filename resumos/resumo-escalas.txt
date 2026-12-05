@@ -1,0 +1,21 @@
+ESCALA DO ALVO — 7 dobras (+ validação, secundária). Teste não usado.
+
+Conferência: maior diferença entre a escala log e o já reportado = 0.020 -> FALHOU
+
+Floresta atual
+  h=1 log corrigido  vence log 3/7  ganho RMSE mediano  -3.3%  Wilcoxon p=0.47  ganho MAE mediano  -3.4%  vence persistência 3/7
+  h=4 log corrigido  vence log 3/7  ganho RMSE mediano -10.5%  Wilcoxon p=0.22  ganho MAE mediano -10.0%  vence persistência 3/7
+  h=1 raiz           vence log 5/7  ganho RMSE mediano  +0.7%  Wilcoxon p=0.81  ganho MAE mediano  +0.5%  vence persistência 4/7
+  h=4 raiz           vence log 3/7  ganho RMSE mediano  -2.9%  Wilcoxon p=0.30  ganho MAE mediano  -1.5%  vence persistência 3/7
+  h=1 Poisson        vence log 2/7  ganho RMSE mediano  -0.7%  Wilcoxon p=0.38  ganho MAE mediano  -5.8%  vence persistência 3/7
+  h=4 Poisson        vence log 2/7  ganho RMSE mediano  -9.8%  Wilcoxon p=0.22  ganho MAE mediano  -7.5%  vence persistência 3/7
+
+V1
+  h=1 log corrigido  vence log 3/7  ganho RMSE mediano  -2.1%  Wilcoxon p=0.58  ganho MAE mediano  -2.8%  vence persistência 5/7
+  h=4 log corrigido  vence log 3/7  ganho RMSE mediano  -7.9%  Wilcoxon p=0.22  ganho MAE mediano  -4.8%  vence persistência 4/7
+  h=1 raiz           vence log 4/7  ganho RMSE mediano  +0.4%  Wilcoxon p=0.81  ganho MAE mediano  -0.5%  vence persistência 5/7
+  h=4 raiz           vence log 3/7  ganho RMSE mediano  -3.8%  Wilcoxon p=0.38  ganho MAE mediano  -1.2%  vence persistência 4/7
+  h=1 Poisson        vence log 3/7  ganho RMSE mediano  -0.6%  Wilcoxon p=0.81  ganho MAE mediano  -3.2%  vence persistência 4/7
+  h=4 Poisson        vence log 2/7  ganho RMSE mediano -11.4%  Wilcoxon p=0.16  ganho MAE mediano  -6.5%  vence persistência 3/7
+Conferência: diferença de até 0,02 vem da versão do scikit-learn (investigado: mesmo código e sementes dão 12,63 com ou sem OOB); menor que o dp entre sementes; comparações entre escalas feitas no mesmo ambiente.
+Conclusão: manter log(1+y).

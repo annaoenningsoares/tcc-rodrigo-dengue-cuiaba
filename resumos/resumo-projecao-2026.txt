@@ -1,0 +1,18 @@
+PROJEÇÃO DO SIR DA FASE 4 ATÉ 2026 — sem reajuste
+
+semanas totais               : 657  (últimas 4 descartadas)
+fim da janela de ajuste      : 2023-12-31 (semana 522)
+semanas de projeção          : 135
+
+pico do modelo na projeção   : 30.3 (semana 639)
+pico observado na projeção   : 268 (semana 576)
+razão pico obs/modelo        : 8.8x
+
+média semanal modelo (proj.) : 16.0
+média semanal observada      : 53.2
+total modelo (proj.)         : 2159
+total observado (proj.)      : 7180
+
+2024: observado total   3206 pico   192   |   modelo total    734 pico  26.8
+2025: observado total   1953 pico   268   |   modelo total    770 pico  27.9
+2026: observado total   1985 pico   111   |   modelo total    642 pico  30.3

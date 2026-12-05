@@ -1,0 +1,46 @@
+SIR SAZONAL NAS SETE DOBRAS — projeção livre, reajuste por dobra. Teste não usado.
+
+Conferência: persistência × tabela_rmse_dobras, maior diferença 0.000; SQR 2014–2021 = 229.19 (fase 6: 229.19) -> OK
+(informativo) climatologia recalculada × tabela: maior diferença 0.000
+
+AJUSTE POR DOBRA
+       2017 (2014–2016): partida G (ótimo da fase 4)  SQR    64.49 (2ª melhor    64.49)  beta0 0.266 beta1 0.097 phi  -1.27 S0 0.950  R0 1.064  pico SIR   60.0 obs  228.0  FRONTEIRA S0
+       2018 (2014–2017): partida H (ótimo da fase 6)  SQR    85.28 (2ª melhor    85.28)  beta0 0.267 beta1 0.186 phi   1.98 S0 0.950  R0 1.067  pico SIR   77.9 obs  156.0  FRONTEIRA S0
+       2019 (2014–2018): partida G (ótimo da fase 4)  SQR   141.25 (2ª melhor   141.25)  beta0 0.263 beta1 0.244 phi   1.39 S0 0.950  R0 1.051  pico SIR   42.2 obs   29.0  FRONTEIRA S0
+       2020 (2014–2019): partida F (saz. fraca)       SQR   178.85 (2ª melhor   178.85)  beta0 0.260 beta1 0.241 phi   2.11 S0 0.950  R0 1.041  pico SIR   19.1 obs   73.0  FRONTEIRA S0
+       2021 (2014–2020): partida G (ótimo da fase 4)  SQR   203.45 (2ª melhor   203.45)  beta0 0.261 beta1 0.268 phi   3.16 S0 0.950  R0 1.044  pico SIR   16.8 obs   46.0  FRONTEIRA S0
+       2022 (2014–2021): partida C (S0 grande)        SQR   229.19 (2ª melhor   229.19)  beta0 0.262 beta1 0.283 phi   4.04 S0 0.950  R0 1.045  pico SIR   14.5 obs   60.0  FRONTEIRA S0
+       2023 (2014–2022): partida C (S0 grande)        SQR   276.65 (2ª melhor   276.65)  beta0 0.266 beta1 0.308 phi   4.85 S0 0.937  R0 1.061  pico SIR   14.0 obs  114.0
+  2022–2023 (2014–2021): partida C (S0 grande)        SQR   229.19 (2ª melhor   229.19)  beta0 0.262 beta1 0.283 phi   4.04 S0 0.950  R0 1.045  pico SIR   14.5 obs  114.0  FRONTEIRA S0
+
+RMSE POR DOBRA
+  h=1              SIR   ClimatologiaSazonal-ingênuo   Persistência Floresta atual             V1
+       2017          58.43          59.84          67.56          22.42          32.28          31.27
+       2018          34.47          33.82          54.44          15.15          22.20          18.23
+       2019          16.07          36.71          42.96           5.95           6.26           5.36
+       2020          18.13          18.67          17.96          11.91          11.93          10.93
+       2021          11.08          16.48          12.17           7.23           6.53           6.74
+       2022          19.21          11.75          12.48           8.11           7.78           7.76
+       2023          34.98          19.66          19.58          12.75          12.63          12.84
+  2022–2023          29.29          16.54          16.42          10.68          10.56          10.62
+  h=4              SIR   ClimatologiaSazonal-ingênuo   Persistência Floresta atual             V1
+       2017          58.59          59.93          67.05          43.67          47.44          47.42
+       2018          35.83          34.00          56.33          28.19          43.93          27.79
+       2019          15.50          36.32          40.41           8.06          10.53           9.55
+       2020          18.05          19.07          17.91          19.37          19.86          17.75
+       2021          11.32          16.39          12.17           9.74           7.58           7.75
+       2022          19.16          12.22          12.45          13.84          10.69          10.47
+       2023          35.95          19.21          20.67          26.07          22.15          21.50
+  2022–2023          29.89          16.31          17.06          20.87          17.65          17.02
+
+SIR CONTRA CADA REFERÊNCIA (7 dobras): vitórias, ganho mediano de RMSE (positivo = SIR melhor), Wilcoxon
+  h=1 contra Climatologia   : vence 4/7, ganho mediano   +2.4%, p=0.812
+  h=4 contra Climatologia   : vence 4/7, ganho mediano   +2.2%, p=0.938
+  h=1 contra Sazonal-ingênuo: vence 4/7, ganho mediano   +8.9%, p=0.688
+  h=4 contra Sazonal-ingênuo: vence 4/7, ganho mediano   +7.0%, p=0.688
+  h=1 contra Persistência   : vence 0/7, ganho mediano -137.0%, p=0.016
+  h=4 contra Persistência   : vence 1/7, ganho mediano  -34.2%, p=0.031
+  h=1 contra Floresta atual : vence 0/7, ganho mediano  -81.0%, p=0.016
+  h=4 contra Floresta atual : vence 2/7, ganho mediano  -47.2%, p=0.078
+  h=1 contra V1             : vence 0/7, ganho mediano  -89.1%, p=0.016
+  h=4 contra V1             : vence 0/7, ganho mediano  -46.2%, p=0.016

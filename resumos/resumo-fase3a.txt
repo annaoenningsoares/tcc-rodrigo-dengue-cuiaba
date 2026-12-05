@@ -1,0 +1,93 @@
+FASE 3a — RESUMO
+Semanas: 661 | período: 2013-12-29 a 2026-08-23
+Semanas sem medição climática: 21
+
+PICOS POR TEMPORADA
+ temporada  semanas  total  pico  se_pico mes_pico
+      2014       53 1759.0  65.0       13      mar
+      2015       52 4589.0 214.0       18      mai
+      2016       52 2257.0 136.0        4      jan
+      2017       52 3807.0 228.0       13      mar
+      2018       52 1735.0 156.0        5      jan
+      2019       52  552.0  29.0       14      mar
+      2020       53 1096.0  73.0       10      mar
+      2021       52  856.0  46.0        9      fev
+      2022       52 1067.0  60.0       12      mar
+      2023       52 1559.0 114.0       18      abr
+      2024       52 3110.0 192.0       18      abr
+      2025       53 2085.0 268.0        3      jan
+      2026       34 2032.0 111.0       18      mai
+
+SE do pico — mediana 13, faixa 3 a 18
+
+CCF — SÉRIES BRUTAS (log casos)
+ defasagem         r   n variavel
+         0 -0.116634 640  tempmed
+         1 -0.101495 639  tempmed
+         2 -0.072904 638  tempmed
+         3 -0.051763 637  tempmed
+         4 -0.025035 636  tempmed
+         5 -0.005302 635  tempmed
+         6  0.020173 634  tempmed
+         7  0.038394 633  tempmed
+         8  0.051423 632  tempmed
+         9  0.056114 631  tempmed
+        10  0.081278 630  tempmed
+        11  0.101884 629  tempmed
+        12  0.121998 628  tempmed
+        13  0.161152 627  tempmed
+ defasagem        r   n variavel
+         0 0.346327 640  umidmed
+         1 0.378604 639  umidmed
+         2 0.401455 638  umidmed
+         3 0.408285 637  umidmed
+         4 0.412142 636  umidmed
+         5 0.422251 635  umidmed
+         6 0.413683 634  umidmed
+         7 0.404687 633  umidmed
+         8 0.402923 632  umidmed
+         9 0.383528 631  umidmed
+        10 0.365588 630  umidmed
+        11 0.347294 629  umidmed
+        12 0.315798 628  umidmed
+        13 0.265680 627  umidmed
+
+CCF — ANOMALIAS (climatologia removida)  <<< base da recomendação
+ defasagem         r   n variavel
+         0 -0.008012 640  tempmed
+         1 -0.023428 639  tempmed
+         2 -0.013139 638  tempmed
+         3 -0.012621 637  tempmed
+         4  0.004960 636  tempmed
+         5  0.005402 635  tempmed
+         6  0.014570 634  tempmed
+         7  0.006847 633  tempmed
+         8 -0.004741 632  tempmed
+         9 -0.027635 631  tempmed
+        10 -0.013815 630  tempmed
+        11 -0.020402 629  tempmed
+        12 -0.027955 628  tempmed
+        13 -0.012254 627  tempmed
+ defasagem        r   n variavel
+         0 0.030601 640  umidmed
+         1 0.052278 639  umidmed
+         2 0.065097 638  umidmed
+         3 0.051255 637  umidmed
+         4 0.036597 636  umidmed
+         5 0.049192 635  umidmed
+         6 0.033280 634  umidmed
+         7 0.029031 633  umidmed
+         8 0.043959 632  umidmed
+         9 0.035300 631  umidmed
+        10 0.031270 630  umidmed
+        11 0.043344 629  umidmed
+        12 0.039537 628  umidmed
+        13 0.013626 627  umidmed
+
+pico de |r| — tempmed bruta        defasagem 13  r = +0.161
+pico de |r| — umidmed bruta        defasagem  5  r = +0.422
+pico de |r| — tempmed anomalia     defasagem 12  r = -0.028
+pico de |r| — umidmed anomalia     defasagem  2  r = +0.065
+
+faixa de referência ±1,96/sqrt(n), n = 627: ±0.078
+(faixa otimista: as séries são autocorrelacionadas, o n efetivo é menor que o n nominal)

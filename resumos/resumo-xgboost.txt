@@ -1,0 +1,7 @@
+XGBOOST CONTRA A FLORESTA — 7 dobras (+ validação, secundária). Teste não usado.
+Desvio-padrão máximo entre sementes (XGBoost): 0.0000
+
+  Floresta atual  h=1: XGB vence RF 0/7, ganho RMSE mediano -13.2%, Wilcoxon p=0.02, ganho MAE mediano -14.8%; vence persistência: XGB 0/7, RF 3/7; dobras com previsão acima do teto: 0/7
+  Floresta atual  h=4: XGB vence RF 0/7, ganho RMSE mediano -27.1%, Wilcoxon p=0.02, ganho MAE mediano -23.2%; vence persistência: XGB 0/7, RF 3/7; dobras com previsão acima do teto: 0/7
+  V1              h=1: XGB vence RF 1/7, ganho RMSE mediano -13.1%, Wilcoxon p=0.05, ganho MAE mediano -13.5%; vence persistência: XGB 1/7, RF 4/7; dobras com previsão acima do teto: 0/7
+  V1              h=4: XGB vence RF 1/7, ganho RMSE mediano -17.3%, Wilcoxon p=0.03, ganho MAE mediano -12.0%; vence persistência: XGB 2/7, RF 5/7; dobras com previsão acima do teto: 0/7

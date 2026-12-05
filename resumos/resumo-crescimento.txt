@@ -1,0 +1,26 @@
+CRESCIMENTO E ACELERAÇÃO EM V1 — 7 dobras. Teste não usado.
+
+Conferência: V1 × script 30, maior diferença 0.000; Brier V1 × script 34, 0.0000 -> OK
+
+RMSE — comparações (7 dobras)
+  h=1 V1 + crescimento × V1: vence 4/7, ganho mediano +0.5%, p=1.000
+  h=4 V1 + crescimento × V1: vence 2/7, ganho mediano -0.1%, p=0.578
+  h=1 V1 + cresc. + aceleração × V1: vence 2/7, ganho mediano -1.2%, p=0.578
+  h=4 V1 + cresc. + aceleração × V1: vence 3/7, ganho mediano -1.2%, p=1.000
+  h=1 V1 + cresc. + aceleração × V1 + crescimento: vence 3/7, ganho mediano -0.5%, p=0.812
+  h=4 V1 + cresc. + aceleração × V1 + crescimento: vence 5/7, ganho mediano +0.6%, p=0.812
+  RMSE mediano nas dobras (h=1 / h=4): V1 10.93 / 17.75; V1 + crescimento 11.08 / 18.36; V1 + cresc. + aceleração 11.07 / 18.82
+
+RISCO DE LIMIAR (7 dobras)
+  h=1 V1                         Brier médio 0.0396; detectados 36/44, falsos 8, cruzamentos antecipados 2/7
+  h=4 V1                         Brier médio 0.0622; detectados 29/44, falsos 15, cruzamentos antecipados 5/17
+  h=1 V1 + crescimento           Brier médio 0.0397; detectados 34/44, falsos 7, cruzamentos antecipados 0/7; vence V1 no Brier em 4/7
+  h=4 V1 + crescimento           Brier médio 0.0622; detectados 27/44, falsos 15, cruzamentos antecipados 3/17; vence V1 no Brier em 3/7
+  h=1 V1 + cresc. + aceleração   Brier médio 0.0402; detectados 36/44, falsos 9, cruzamentos antecipados 2/7; vence V1 no Brier em 2/7
+  h=4 V1 + cresc. + aceleração   Brier médio 0.0633; detectados 29/44, falsos 15, cruzamentos antecipados 5/17; vence V1 no Brier em 3/7
+
+IMPORTÂNCIA POR GRUPO (aumento do RMSE %, mediana [mín; máx] nas 7 dobras)
+  h=1 V1 + crescimento           Casos recentes +117.0% [+52.6; +211.7] (1º em 7) | Sazonalidade +5.9% [+2.3; +12.9] (1º em 0) | Crescimento +7.8% [-3.9; +17.0] (1º em 0)
+  h=4 V1 + crescimento           Casos recentes +44.6% [+16.4; +94.0] (1º em 7) | Sazonalidade +12.1% [+1.8; +34.5] (1º em 0) | Crescimento +1.4% [-4.9; +6.6] (1º em 0)
+  h=1 V1 + cresc. + aceleração   Casos recentes +117.2% [+55.0; +223.5] (1º em 7) | Sazonalidade +3.8% [+2.5; +12.9] (1º em 0) | Crescimento +3.9% [-5.6; +13.0] (1º em 0)
+  h=4 V1 + cresc. + aceleração   Casos recentes +47.6% [+18.4; +98.9] (1º em 7) | Sazonalidade +11.7% [+2.1; +38.1] (1º em 0) | Crescimento +0.6% [-6.6; +5.6] (1º em 0)

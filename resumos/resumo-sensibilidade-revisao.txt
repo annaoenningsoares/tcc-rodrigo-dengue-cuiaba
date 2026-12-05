@@ -1,0 +1,80 @@
+SENSIBILIDADE DO TESTE À REVISÃO DO INFODENGUE — A (2/9) × B (23/10). Modelos idênticos.
+
+CONFERÊNCIA (versão A)
+  Persistência       h=1:  21.39 (esperado  21.39) OK
+  Persistência       h=4:  50.66 (esperado  50.66) OK
+  Sazonal-ingênuo    h=1:  74.18 (esperado  74.18) OK
+  Sazonal-ingênuo    h=4:  74.90 (esperado  74.90) OK
+  Climatologia       h=1:  53.05 (esperado  53.05) OK
+  Climatologia       h=4:  53.63 (esperado  53.63) OK
+  SIR sazonal        h=1:  62.90 (esperado  62.90) OK
+  SIR sazonal        h=4:  63.48 (esperado  63.48) OK
+  Floresta atual     h=1:  29.10 (esperado  29.10) OK
+  Floresta atual     h=4:  44.37 (esperado  44.37) OK
+  Atual com clima    h=1:  31.53 (esperado  31.53) OK
+  Atual com clima    h=4:  44.43 (esperado  44.43) OK
+  V1                 h=1:  27.15 (esperado  27.15) OK
+  V1                 h=4:  41.70 (esperado  41.70) OK
+  V1 com clima       h=1:  29.77 (esperado  29.77) OK
+  V1 com clima       h=4:  43.43 (esperado  43.43) OK
+  V1 + persistência  h=1:  21.97 (esperado  21.97) OK
+  V1 + persistência  h=4:  43.62 (esperado  43.62) OK
+  Brier V1 h=1: 0.062 (esperado 0.062) OK
+  Brier V1 h=4: 0.117 (esperado 0.117) OK
+  -> CONFIRMADA
+
+RMSE NO TESTE INTEIRO: A → B (diferença)
+  Persistência       h=1:  21.39 →  21.34 (-0.05)   h=4:  50.66 →  50.53 (-0.13)
+  Sazonal-ingênuo    h=1:  74.18 →  74.62 (+0.44)   h=4:  74.90 →  75.35 (+0.45)
+  Climatologia       h=1:  53.05 →  53.52 (+0.47)   h=4:  53.63 →  54.10 (+0.47)
+  SIR sazonal        h=1:  62.90 →  63.38 (+0.48)   h=4:  63.48 →  63.97 (+0.49)
+  Floresta atual     h=1:  29.10 →  29.15 (+0.05)   h=4:  44.37 →  44.51 (+0.14)
+  Atual com clima    h=1:  31.53 →  31.54 (+0.01)   h=4:  44.43 →  44.48 (+0.04)
+  V1                 h=1:  27.15 →  27.20 (+0.05)   h=4:  41.70 →  41.82 (+0.11)
+  V1 com clima       h=1:  29.77 →  29.80 (+0.03)   h=4:  43.43 →  43.49 (+0.06)
+  V1 + persistência  h=1:  21.97 →  21.95 (-0.01)   h=4:  43.62 →  43.59 (-0.03)
+
+MAE NO TESTE INTEIRO: A → B
+  Persistência       h=1:  13.84 →  13.67   h=4:  30.82 →  30.59
+  Sazonal-ingênuo    h=1:  53.13 →  53.96   h=4:  53.72 →  54.57
+  Climatologia       h=1:  33.02 →  33.81   h=4:  33.52 →  34.32
+  SIR sazonal        h=1:  40.05 →  40.89   h=4:  40.35 →  41.20
+  Floresta atual     h=1:  15.76 →  15.88   h=4:  26.57 →  26.87
+  Atual com clima    h=1:  16.77 →  16.82   h=4:  26.39 →  26.47
+  V1                 h=1:  14.62 →  14.75   h=4:  24.87 →  25.09
+  V1 com clima       h=1:  15.65 →  15.75   h=4:  25.45 →  25.55
+  V1 + persistência  h=1:  13.28 →  13.16   h=4:  26.13 →  26.13
+
+RMSE EM 2026 (ano da semana de origem): A → B
+  Persistência       h=1:  14.65 →  14.30   h=4:  31.43 →  30.35
+  Sazonal-ingênuo    h=1:  90.35 →  92.02   h=4:  62.86 →  65.52
+  Climatologia       h=1:  35.84 →  38.91   h=4:  37.83 →  41.07
+  SIR sazonal        h=1:  50.98 →  53.67   h=4:  53.62 →  56.47
+  Floresta atual     h=1:  16.16 →  16.56   h=4:  29.83 →  30.85
+  Atual com clima    h=1:  15.79 →  15.87   h=4:  25.54 →  25.91
+  V1                 h=1:  15.10 →  15.50   h=4:  27.66 →  28.51
+  V1 com clima       h=1:  15.18 →  15.49   h=4:  23.88 →  24.42
+  V1 + persistência  h=1:  14.10 →  14.00   h=4:  26.60 →  26.33
+
+COMPARAÇÕES NO TESTE INTEIRO (RMSE): o primeiro vence? A / B
+  Persistência × Floresta atual: h=1: sim / sim   h=4: não / não
+  Persistência × V1: h=1: sim / sim   h=4: não / não
+  Persistência × Atual com clima: h=1: sim / sim   h=4: não / não
+  Persistência × V1 com clima: h=1: sim / sim   h=4: não / não
+  V1 + persistência × Persistência: h=1: não / não   h=4: sim / sim
+  V1 × Floresta atual: h=1: sim / sim   h=4: sim / sim
+  Floresta atual × Atual com clima: h=1: sim / sim   h=4: sim / não  ← MUDA
+  V1 × V1 com clima: h=1: sim / sim   h=4: sim / sim
+  V1 com clima × Atual com clima: h=1: sim / sim   h=4: sim / sim
+  Climatologia × SIR sazonal: h=1: sim / sim   h=4: sim / sim
+  V1 × V1 + persistência: h=1: não / não   h=4: sim / sim
+
+RISCO DE LIMIAR (L = 46): A → B
+  h=1 Persistência       Brier 0.104 → 0.097; eventos 56 → 58; detectados 49 → 51; falsos 7 → 6; cruz. antec. 0/7 → 0/7
+  h=4 Persistência       Brier 0.168 → 0.168; eventos 55 → 57; detectados 44 → 45; falsos 11 → 10; cruz. antec. 0/11 → 0/12
+  h=1 Floresta (atual)   Brier 0.065 → 0.065; eventos 56 → 58; detectados 50 → 52; falsos 7 → 6; cruz. antec. 2/7 → 2/7
+  h=4 Floresta (atual)   Brier 0.131 → 0.134; eventos 55 → 57; detectados 41 → 41; falsos 9 → 9; cruz. antec. 3/11 → 3/12
+  h=1 Floresta (V1)      Brier 0.062 → 0.062; eventos 56 → 58; detectados 51 → 53; falsos 7 → 6; cruz. antec. 2/7 → 2/7
+  h=4 Floresta (V1)      Brier 0.117 → 0.118; eventos 55 → 57; detectados 44 → 45; falsos 10 → 10; cruz. antec. 3/11 → 3/12
+  h=1 Combinação         Brier 0.077 → 0.073; eventos 56 → 58; detectados 49 → 51; falsos 7 → 6; cruz. antec. 0/7 → 0/7
+  h=4 Combinação         Brier 0.127 → 0.128; eventos 55 → 57; detectados 44 → 45; falsos 11 → 10; cruz. antec. 0/11 → 0/12

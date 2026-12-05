@@ -1,0 +1,65 @@
+FASE 5 — MODELOS DE REFERÊNCIA E FLORESTA ALEATÓRIA
+
+IMPUTAÇÃO (interpolação linear, Seção 4.2 do projeto)
+  tempmed         21 semanas imputadas (3.2%)
+  umidmed         21 semanas imputadas (3.2%)
+  chuva_semana    71 semanas imputadas (10.7%)
+  chuva_4s        81 semanas imputadas (12.3%)
+  chuva_8s       101 semanas imputadas (15.3%)
+
+RECORTES
+  ajuste    : 418 semanas  (2014–2021)
+  validação : 104 semanas  (2022–2023)
+  teste     : 139 semanas  (2024+)  <- NÃO usado nesta fase
+
+========================================================================
+MÉTRICAS NA VALIDAÇÃO (2022–2023), escala original
+========================================================================
+
+  h = 1 semana(s)
+
+    modelo                       MAE      RMSE  RMSE/sazonal
+    Persistência                7.59     10.68         0.651
+    Sazonal-ingênuo            10.66     16.42         1.000
+    Floresta (sem clima)        6.91     10.56         0.643 ±0.1
+    Floresta (com clima)        7.13     10.89         0.663 ±0.1
+
+  h = 4 semana(s)
+
+    modelo                       MAE      RMSE  RMSE/sazonal
+    Persistência               13.87     20.87         1.223
+    Sazonal-ingênuo            11.29     17.06         1.000
+    Floresta (sem clima)       11.74     17.65         1.034 ±0.1
+    Floresta (com clima)       12.10     18.38         1.077 ±0.3
+
+========================================================================
+O CLIMA AJUDA? (teste previsto desde a fase 3)
+========================================================================
+
+  h = 1: RMSE sem clima 10.56 (±0.10), com clima 10.89 (±0.14)
+         diferença: +3.1%  — o clima PIORA
+  h = 4: RMSE sem clima 17.65 (±0.07), com clima 18.38 (±0.26)
+         diferença: +4.1%  — o clima PIORA
+
+  ATENÇÃO (30/9/2026): os dois números acima são de UMA janela. A verificação
+  em sete dobras de origem móvel (script 22_estabilidade_clima.py) dá efeito
+  mediano de +0.9% (h=1) e +1.2% (h=4), com o sinal invertendo entre dobras —
+  piora em 4 de 7, melhora em 3. A conclusão "o clima não acrescenta poder
+  preditivo" é confirmada; a magnitude "3 a 4%" NÃO é sustentada.
+
+IMPORTÂNCIA DAS VARIÁVEIS (permutação, modelo sem clima)
+
+  h = 1:
+    casos_lag1         0.2960
+    sin52              0.0986
+    casos_lag2         0.0878
+    casos_lag3         0.0827
+    casos_lag4         0.0191
+    casos_lag6         0.0111
+  h = 4:
+    casos_lag1         0.2080
+    sin52              0.1383
+    casos_lag2         0.1188
+    cos52              0.0975
+    casos_lag3         0.0447
+    casos_lag4         0.0238

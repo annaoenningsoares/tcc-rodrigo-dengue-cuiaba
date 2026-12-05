@@ -1,0 +1,27 @@
+V1 COM CLIMA (desenho 2×2) — 7 dobras. Teste não usado.
+
+Conferência: atual com clima reajustada × script 25, maior diferença 0.016 -> OK
+
+COMPARAÇÕES (7 dobras)
+  h=1 V1 com clima × V1 (efeito do clima, 4 defasagens): vence 1/7, ganho mediano -4.4%, Wilcoxon p=0.109
+  h=4 V1 com clima × V1 (efeito do clima, 4 defasagens): vence 2/7, ganho mediano -2.5%, Wilcoxon p=0.109
+  h=1 atual com clima × atual (efeito do clima, 8 defasagens): vence 2/7, ganho mediano -1.2%, Wilcoxon p=0.219
+  h=4 atual com clima × atual (efeito do clima, 8 defasagens): vence 4/7, ganho mediano +0.9%, Wilcoxon p=1.000
+  h=1 V1 com clima × atual com clima (4 vs 8 defasagens, com clima): vence 4/7, ganho mediano +1.4%, Wilcoxon p=0.469
+  h=4 V1 com clima × atual com clima (4 vs 8 defasagens, com clima): vence 5/7, ganho mediano +2.4%, Wilcoxon p=0.156
+  h=1 V1 × atual (4 vs 8 defasagens, sem clima): vence 5/7, ganho mediano +3.1%, Wilcoxon p=0.219
+  h=4 V1 × atual (4 vs 8 defasagens, sem clima): vence 6/7, ganho mediano +3.0%, Wilcoxon p=0.078
+  h=1 V1 com clima × persistência: vence 4/7, ganho mediano +0.0%, Wilcoxon p=0.812
+  h=4 V1 com clima × persistência: vence 5/7, ganho mediano +2.3%, Wilcoxon p=0.688
+  h=1 V1 com clima × atual: vence 4/7, ganho mediano +1.7%, Wilcoxon p=0.812
+  h=4 V1 com clima × atual: vence 4/7, ganho mediano +0.3%, Wilcoxon p=0.812
+
+QUADRO 2×2 — RMSE mediano nas 7 dobras (h=1 / h=4)
+  8 defasagens: sem clima 11.93 / 19.86   com clima 11.91 / 19.68
+  4 defasagens: sem clima 10.93 / 17.75   com clima 11.27 / 18.92
+
+IMPORTÂNCIA POR GRUPO DE V1 COM CLIMA (aumento do RMSE %, mediana [mín; máx] nas 7 dobras)
+  h=1: Casos recentes +114.7% [+51.0; +193.0] (1º em 7) | Sazonalidade +5.9% [+0.5; +8.9] (1º em 0) | Clima +1.9% [-3.5; +2.6] (1º em 0)
+        três atributos: casos_lag1 (+33.0%), casos_lag2 (+16.7%), casos_lag3 (+5.8%)
+  h=4: Casos recentes +50.6% [+10.7; +84.5] (1º em 7) | Sazonalidade +8.3% [-0.8; +30.5] (1º em 0) | Clima -0.5% [-9.1; +5.5] (1º em 0)
+        três atributos: cos52 (+9.5%), casos_lag1 (+5.8%), casos_lag2 (+3.5%)

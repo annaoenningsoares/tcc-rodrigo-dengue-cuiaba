@@ -1,0 +1,13 @@
+NÚMEROS DERIVADOS DO SIR SAZONAL (Seções 2.3 e 3.2 do TCC)
+
+Ajuste refeito (partida C (phi=13, S0 grande)): SQR 314.76 (fase 4: 314,76)
+  beta0 0.3428  beta1 0.3355  phi 5.44  S0/N 0.7189  I0/N 2.721e-04
+
+FRAÇÃO DE SUSCETÍVEIS S(t)/N NO TREINO (2014–2023)
+  início 0.71886   fim 0.73054   mínimo 0.71573 (semana 79 do treino)   máximo 0.73054
+  nascimentos repõem 13.1% de N; infecções do modelo consomem 2.5% de N
+  (casos notificados no treino: 19277, isto é, 3.1% de N)
+
+NÚMEROS DE REPRODUÇÃO
+  R0 = beta0/(gamma+mu) = 1.370
+  Re com S/N = 0.72: vale 0.66   pico 1.32   média no ciclo 0.986

@@ -1,0 +1,34 @@
+IMPORTÂNCIA POR GRUPO — 7 dobras, teste não usado.
+
+CONFERÊNCIA
+  -> OK (todas as dobras dentro da tolerância)
+
+h=1 — aumento do RMSE (%) ao embaralhar o grupo: mediana [mín; máx] nas 7 dobras; e quantas dobras o grupo foi o mais importante
+  Original             Casos recentes +117.5% [+39.0; +193.7] (1º em 7) | Casos antigos +1.7% [-4.5; +4.4] (1º em 0) | Sazonalidade +5.6% [+3.7; +14.4] (1º em 0)
+  Original com clima   Casos recentes +88.2% [+34.7; +161.9] (1º em 7) | Casos antigos +1.3% [-3.0; +7.5] (1º em 0) | Sazonalidade +3.6% [+0.6; +8.6] (1º em 0) | Clima +2.0% [-5.5; +2.7] (1º em 0)
+  V1                   Casos recentes +128.2% [+64.8; +208.3] (1º em 7) | Sazonalidade +6.6% [+3.4; +18.4] (1º em 0)
+  V2                   Casos recentes +116.0% [+43.1; +209.0] (1º em 7) | Sazonalidade +2.7% [+0.4; +8.7] (1º em 0) | Clima +6.4% [-2.1; +14.2] (1º em 0)
+  V3                   Casos recentes +109.8% [+38.6; +212.0] (1º em 7) | Sazonalidade +4.8% [+0.4; +12.6] (1º em 0) | Clima +2.0% [-2.0; +10.9] (1º em 0)
+  Risco (original)     Casos recentes +0.0630 [+0.0001; +0.2951] (1º em 5) | Casos antigos +0.0021 [-0.0009; +0.0043] (1º em 2) | Sazonalidade +0.0028 [-0.0010; +0.0100] (1º em 0)
+  Risco (V1)           Casos recentes +0.0587 [-0.0013; +0.3087] (1º em 5) | Sazonalidade +0.0029 [-0.0018; +0.0122] (1º em 2)
+
+h=4 — aumento do RMSE (%) ao embaralhar o grupo: mediana [mín; máx] nas 7 dobras; e quantas dobras o grupo foi o mais importante
+  Original             Casos recentes +42.1% [+14.6; +103.5] (1º em 7) | Casos antigos -2.1% [-9.2; +8.0] (1º em 0) | Sazonalidade +10.1% [-0.6; +35.6] (1º em 0)
+  Original com clima   Casos recentes +30.7% [+7.8; +82.3] (1º em 7) | Casos antigos -0.2% [-7.4; +6.0] (1º em 0) | Sazonalidade +5.6% [-0.7; +26.4] (1º em 0) | Clima -1.1% [-10.2; +5.0] (1º em 0)
+  V1                   Casos recentes +54.5% [+14.5; +114.3] (1º em 7) | Sazonalidade +17.6% [+0.5; +48.9] (1º em 0)
+  V2                   Casos recentes +33.4% [+9.3; +115.3] (1º em 7) | Sazonalidade +5.2% [+1.0; +23.8] (1º em 0) | Clima +1.3% [-1.1; +24.8] (1º em 0)
+  V3                   Casos recentes +37.7% [+1.2; +96.9] (1º em 7) | Sazonalidade +7.7% [-0.4; +21.0] (1º em 0) | Clima +2.8% [-5.8; +9.4] (1º em 0)
+  Risco (original)     Casos recentes +0.0375 [-0.0017; +0.2231] (1º em 5) | Casos antigos +0.0018 [-0.0283; +0.0058] (1º em 1) | Sazonalidade +0.0171 [-0.0027; +0.0337] (1º em 1)
+  Risco (V1)           Casos recentes +0.0370 [-0.0032; +0.1910] (1º em 5) | Sazonalidade +0.0251 [-0.0032; +0.0442] (1º em 2)
+
+TRÊS ATRIBUTOS INDIVIDUAIS MAIS IMPORTANTES (mediana nas dobras, aumento do RMSE %)
+  h=1 Original             casos_lag1 (+58.4%), casos_lag2 (+20.8%), casos_lag3 (+5.9%)
+  h=4 Original             casos_lag1 (+11.5%), cos52 (+8.4%), sin52 (+2.2%)
+  h=1 Original com clima   casos_lag1 (+36.1%), casos_lag2 (+18.9%), casos_lag3 (+6.4%)
+  h=4 Original com clima   casos_lag1 (+5.3%), cos52 (+4.1%), casos_lag2 (+2.2%)
+  h=1 V1                   casos_lag1 (+72.7%), casos_lag2 (+17.6%), casos_lag3 (+5.5%)
+  h=4 V1                   casos_lag1 (+17.3%), cos52 (+13.9%), casos_lag2 (+5.7%)
+  h=1 V2                   casos_lag1 (+42.8%), casos_lag2 (+17.5%), casos_lag3 (+3.3%)
+  h=4 V2                   casos_lag1 (+6.1%), cos52 (+4.7%), sin52 (+0.6%)
+  h=1 V3                   casos_lag1 (+41.2%), casos_lag2 (+20.0%), casos_lag3 (+5.3%)
+  h=4 V3                   casos_lag1 (+10.2%), cos52 (+6.1%), casos_lag2 (+2.9%)
